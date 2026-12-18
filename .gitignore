@@ -42,4 +42,8 @@ stitch_portfolio.html
 stitch_portfolio_screenshot.png
 
 # Documentação de tarefas temporárias
-portfolio-refactor-plan.md
+portfolio-refactor-plan.md
+# Saída gerada pelo script de currículos (regerável com build_resume.py)
+resume-source/out/
+resume-source/*.pdf
+__pycache__/

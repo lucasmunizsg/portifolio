@@ -232,7 +232,9 @@ export const skillsData: Skill[] = [
     { id: "16", name: "Computer Science", category: "Progresso", yearLearned: 2024, usageTime: "+ de 2 anos de aprendizado" },
     { id: "17", name: "Metodologias Ágeis", category: "Progresso", yearLearned: 2018, usageTime: "+ de 2 anos de aprendizado" },
     { id: "18", name: "Power BI", category: "Progresso", yearLearned: 2023, usageTime: "+ de 2 anos de aprendizado" },
-    { id: "19", name: "Inglês", category: "Progresso", yearLearned: 2025, usageTime: "+ de 2 anos de aprendizado" }
+    { id: "19", name: "Inglês", category: "Progresso", yearLearned: 2025, usageTime: "+ de 2 anos de aprendizado" },
+    // Palavra-chave de IA (OpenAI, Gemini, Claude): já usada nos projetos e relevante para triagem de recrutadores/ATS
+    { id: "20", name: "Integração de IA (OpenAI, Gemini, Claude)", category: "Linguagem", yearLearned: 2023, usageTime: "+ de 2 anos de uso" }
 ];
 
 

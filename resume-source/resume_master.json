@@ -1,0 +1,360 @@
+{
+ "contact": {
+  "phone": "(82) 99656-0169",
+  "email": "lucas.journey.dev.br@gmail.com",
+  "linkedin": "linkedin.com/in/lucas-munizsg",
+  "github": "github.com/lucasmunizsg",
+  "site": "journey.dev.br"
+ },
+ "stack": "TypeScript, Tailwind, PostgreSQL, Firebase, Claude, Gemini API",
+ "langs": {
+  "pt": {
+   "file": "Currículo-pt-Lucas Muniz.pdf",
+   "title": "Desenvolvedor Front-End | React · TypeScript · Angular",
+   "loc": "Alagoas, Brasil",
+   "summary": "Desenvolvedor Front-End e analista de tecnologia. Combino pensamento analítico e visão de negócio para criar soluções modernas integradas com Inteligência Artificial, unindo React, Angular e Python.",
+   "h": {
+    "skills": "Habilidades",
+    "exp": "Experiência",
+    "edu": "Educação",
+    "proj": "Projetos",
+    "other": "Outros"
+   },
+   "skills": [
+    [
+     "Front-end",
+     "HTML, CSS, JavaScript (ES6), DOM, TypeScript, React, Angular, Redux"
+    ],
+    [
+     "Dados e back-end",
+     "Python, SQL, NoSQL, MySQL, Power BI, Excel Avançado, Introdução a Machine Learning"
+    ],
+    [
+     "IA",
+     "OpenAI, Gemini API, Claude"
+    ],
+    [
+     "Qualidade e processos",
+     "Git, UnitTest, Cypress, Metodologias Ágeis, Computer Science, POO (inicial)"
+    ],
+    [
+     "Idiomas",
+     "Português (nativo), Inglês (em andamento)"
+    ]
+   ],
+   "exp": [
+    [
+     "Analista de Infraestrutura de Rede e Computadores",
+     "ACRESC",
+     "Penedo-AL",
+     "03/2025 – Atual",
+     "Manutenção e upgrades da rede e dos computadores."
+    ],
+    [
+     "Desenvolvedor Front-End",
+     "Freelancer",
+     "Remoto",
+     "05/2024 – 02/2025",
+     "Melhorias em sistemas internos de desenvolvimento."
+    ],
+    [
+     "Analista de Suporte a Sistemas",
+     "InforSistemas",
+     "Penedo-AL",
+     "10/2020 – 04/2022",
+     "Suporte remoto a sistemas ERP e PDV; manutenção e reparo de computadores."
+    ],
+    [
+     "Comercial e Financeiro",
+     "Conterrânea Soluções Agrícolas",
+     "Penedo-AL",
+     "04/2019 – 08/2020",
+     "Negociações comerciais, gestão de contas, marketing para redes sociais e vendas orgânicas, setor financeiro e pagamentos, atendimento ao cliente."
+    ],
+    [
+     "Analista de Crédito Agropecuário",
+     "Conterrânea Projetos",
+     "Arapiraca-AL",
+     "09/2018 – 04/2019",
+     "Análise de crédito junto ao Banco do Brasil e Banco do Nordeste."
+    ],
+    [
+     "Setor Financeiro e Caixa",
+     "SL Mercado e Construção",
+     "Igreja Nova-AL",
+     "06/2017 – 08/2018",
+     "Financeiro e caixa; reposição de mercadorias e pedidos junto aos fornecedores."
+    ]
+   ],
+   "edu": [
+    [
+     "Curso de Inglês (Oxford Method)",
+     "TBA",
+     "12/2025 – Atual"
+    ],
+    [
+     "CS50: Introdução à Ciência da Computação",
+     "Harvard",
+     "01/2024 – Atual"
+    ],
+    [
+     "Desenvolvimento Web Front-End",
+     "OneBit Code",
+     "11/2023 – Atual"
+    ],
+    [
+     "Bootcamp Desenvolvimento Front-End com Angular",
+     "DIO",
+     "11/2023 – 01/2024"
+    ],
+    [
+     "Bootcamp Ciência de Dados com Python",
+     "DIO",
+     "08/2023 – 10/2023"
+    ],
+    [
+     "Fundamentos do Desenvolvimento Web",
+     "Trybe",
+     "06/2022 – 01/2023"
+    ],
+    [
+     "Curso de Informática",
+     "Microlins",
+     "04/2017 – 08/2018"
+    ],
+    [
+     "Curso de Excel Avançado",
+     "—",
+     "—"
+    ],
+    [
+     "Ensino Médio",
+     "Colégio Leonor Gonçalves Peixoto",
+     "2010 – 2016"
+    ]
+   ],
+   "proj_intro": "Em produção — stack: TypeScript, Tailwind, PostgreSQL, Firebase, Claude, Gemini API.",
+   "proj_prod": [
+    [
+     "Aulas",
+     "plataforma de gestão de aulas para professores autônomos."
+    ],
+    [
+     "Bidding",
+     "gestão de licitações entre empresas e órgãos públicos, centralizando informações e o acompanhamento de licitações ativas."
+    ],
+    [
+     "Walle",
+     "gestão de gastos pessoais, metas, assistente de IA e workspaces, com disponibilidade geral futura."
+    ],
+    [
+     "Assistente Agropecuário",
+     "gestão de recursos e propostas para empresas intermediárias do setor agropecuário, com assistente de IA e fluxos de trabalho."
+    ]
+   ],
+   "proj_study_label": "Estudos e bootcamps",
+   "proj_study": [
+    [
+     "ETL com IA e Python",
+     "prompts personalizados sobre investimentos via APIs OpenAI e Deep IA (Python)."
+    ],
+    [
+     "Shopping Cart",
+     "e-commerce com carrinho, consumindo a API do Mercado Livre (JavaScript)."
+    ],
+    [
+     "Buzzfeed Quiz",
+     "clone do Buzzfeed com componentes dinâmicos (Angular)."
+    ],
+    [
+     "PowerBI Analyst",
+     "dashboard dinâmico para análise detalhada de planilha (Power BI)."
+    ],
+    [
+     "Unit Test",
+     "testes unitários para código pré-existente (JavaScript)."
+    ],
+    [
+     "Pixels Art",
+     "jogo para alterar as cores de um quadrado (HTML, CSS, JavaScript)."
+    ]
+   ],
+   "other": "Prêmio: vencedor do 4º Bootcamp Santander Ciência de Dados com Python (10/2023).",
+   "gaps_title": "Em desenvolvimento"
+  },
+  "en": {
+   "file": "Currículo-en-Lucas Muniz.pdf",
+   "title": "Front-End Developer | React · TypeScript · Angular",
+   "loc": "Alagoas, Brazil",
+   "summary": "Front-End Developer and technology analyst. I combine analytical thinking and business vision to build modern solutions integrated with Artificial Intelligence, bringing together React, Angular and Python.",
+   "h": {
+    "skills": "Skills",
+    "exp": "Experience",
+    "edu": "Education",
+    "proj": "Projects",
+    "other": "Other"
+   },
+   "skills": [
+    [
+     "Front-end",
+     "HTML, CSS, JavaScript (ES6), DOM, TypeScript, React, Angular, Redux"
+    ],
+    [
+     "Data and back-end",
+     "Python, SQL, NoSQL, MySQL, Power BI, Advanced Excel, Introduction to Machine Learning"
+    ],
+    [
+     "AI",
+     "OpenAI, Gemini API, Claude"
+    ],
+    [
+     "Quality and process",
+     "Git, UnitTest, Cypress, Agile Methodologies, Computer Science, OOP (initial)"
+    ],
+    [
+     "Languages",
+     "Portuguese (native), English (in progress)"
+    ]
+   ],
+   "exp": [
+    [
+     "Network and Computer Infrastructure Analyst",
+     "ACRESC",
+     "Penedo-AL",
+     "03/2025 – Present",
+     "Maintenance and upgrades of network and computers."
+    ],
+    [
+     "Front-End Developer",
+     "Freelancer",
+     "Remote",
+     "05/2024 – 02/2025",
+     "Improvements to internal development systems."
+    ],
+    [
+     "Systems Support Analyst",
+     "InforSistemas",
+     "Penedo-AL",
+     "10/2020 – 04/2022",
+     "Remote support for ERP and POS systems; computer maintenance and repair."
+    ],
+    [
+     "Commercial and Finance",
+     "Conterrânea Soluções Agrícolas",
+     "Penedo-AL",
+     "04/2019 – 08/2020",
+     "Commercial negotiations, account management, social media marketing and organic sales, finance and payments, customer service."
+    ],
+    [
+     "Agricultural Credit Analyst",
+     "Conterrânea Projetos",
+     "Arapiraca-AL",
+     "09/2018 – 04/2019",
+     "Credit analysis with Banco do Brasil and Banco do Nordeste."
+    ],
+    [
+     "Finance and Cashier",
+     "SL Mercado e Construção",
+     "Igreja Nova-AL",
+     "06/2017 – 08/2018",
+     "Finance and cashier; restocking and supplier orders."
+    ]
+   ],
+   "edu": [
+    [
+     "English Course (Oxford Method)",
+     "TBA",
+     "12/2025 – Present"
+    ],
+    [
+     "CS50: Introduction to Computer Science",
+     "Harvard",
+     "01/2024 – Present"
+    ],
+    [
+     "Front-End Web Development",
+     "OneBit Code",
+     "11/2023 – Present"
+    ],
+    [
+     "Front-End Development Bootcamp with Angular",
+     "DIO",
+     "11/2023 – 01/2024"
+    ],
+    [
+     "Data Science with Python Bootcamp",
+     "DIO",
+     "08/2023 – 10/2023"
+    ],
+    [
+     "Fundamentals of Web Development",
+     "Trybe",
+     "06/2022 – 01/2023"
+    ],
+    [
+     "Computer Science Course",
+     "Microlins",
+     "04/2017 – 08/2018"
+    ],
+    [
+     "Advanced Excel Course",
+     "—",
+     "—"
+    ],
+    [
+     "High School",
+     "Colégio Leonor Gonçalves Peixoto",
+     "2010 – 2016"
+    ]
+   ],
+   "proj_intro": "In production — stack: TypeScript, Tailwind, PostgreSQL, Firebase, Claude, Gemini API.",
+   "proj_prod": [
+    [
+     "Aulas (Lessons)",
+     "class management platform for independent teachers."
+    ],
+    [
+     "Bidding",
+     "management of bids between companies and public agencies, centralizing information and tracking of active bids."
+    ],
+    [
+     "Walle",
+     "personal expense management, goals, AI assistant and workspaces, with general availability planned."
+    ],
+    [
+     "Agricultural Assistant",
+     "resource and proposal management for intermediary companies in the agricultural sector, with AI assistant and workflows."
+    ]
+   ],
+   "proj_study_label": "Studies and bootcamps",
+   "proj_study": [
+    [
+     "ETL with AI and Python",
+     "personalized investment prompts via OpenAI and Deep AI APIs (Python)."
+    ],
+    [
+     "Shopping Cart",
+     "e-commerce with cart, consuming the Mercado Livre API (JavaScript)."
+    ],
+    [
+     "Buzzfeed Quiz",
+     "Buzzfeed clone with dynamic components (Angular)."
+    ],
+    [
+     "PowerBI Analyst",
+     "dynamic dashboard for detailed spreadsheet analysis (Power BI)."
+    ],
+    [
+     "Unit Test",
+     "unit tests for a pre-existing codebase (JavaScript)."
+    ],
+    [
+     "Pixels Art",
+     "game to change the colors of a square (HTML, CSS, JavaScript)."
+    ]
+   ],
+   "other": "Award: winner of the 4th Santander Data Science with Python Bootcamp (10/2023).",
+   "gaps_title": "In progress"
+  }
+ }
+}

@@ -230,7 +230,9 @@ export const skillsDataEn: Skill[] = [
     { id: "16", name: "Computer Science", category: "Progress", yearLearned: 2024, usageTime: "2+ years of learning" },
     { id: "17", name: "Agile Methodologies", category: "Progress", yearLearned: 2018, usageTime: "2+ years of learning" },
     { id: "18", name: "Power BI", category: "Progress", yearLearned: 2023, usageTime: "2+ years of learning" },
-    { id: "19", name: "English", category: "Progress", yearLearned: 2025, usageTime: "2+ years of learning" }
+    { id: "19", name: "English", category: "Progress", yearLearned: 2025, usageTime: "2+ years of learning" },
+    // Palavra-chave de IA (OpenAI, Gemini, Claude): já usada nos projetos e relevante para triagem de recrutadores/ATS
+    { id: "20", name: "AI Integration (OpenAI, Gemini, Claude)", category: "Language", yearLearned: 2023, usageTime: "2+ years of use" }
 ];
 
 export const resumeDataEn: ResumeVersion[] = [

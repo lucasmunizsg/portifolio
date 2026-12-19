@@ -18,7 +18,7 @@ export const translations = {
       contact: "Contato"
     },
     sections: {
-      skills: "HABILIDADES & INTERESSES",
+      skills: "HABILIDADES & ESTUDO",
       projects: "PROJETOS EM DESTAQUE",
       experience: "EXPERIÊNCIA PROFISSIONAL",
       education: "FORMAÇÃO ACADÊMICA",
@@ -75,9 +75,10 @@ export const translations = {
     },
     skills: {
       subtitle: "Aprendizado & Evolução",
-      title: ["HABILIDADES", "E", "PROGRESSO"],
+      // Atualizado de "HABILIDADES E PROGRESSO" para "HABILIDADES E ESTUDO"
+      title: ["HABILIDADES", "E", "ESTUDO"],
       habilidades: "Habilidades",
-      progresso: "Progresso",
+      estudo: "Estudo",
       footerTitle: ['RESOLVENDO', 'PROBLEMAS', 'COM', 'SOFTWARES', 'QUE', 'CAUSAM', 'IMPACTO', 'NA', 'JORNADA', 'DOS', 'USUÁRIOS']
     },
     // Nova seção: tecnologias utilizadas para construir este próprio portfólio
@@ -118,7 +119,7 @@ export const translations = {
       contact: "Contact"
     },
     sections: {
-      skills: "SKILLS & INTERESTS",
+      skills: "SKILLS & STUDY",
       projects: "FEATURED PROJECTS",
       experience: "PROFESSIONAL EXPERIENCE",
       education: "ACADEMIC BACKGROUND",
@@ -175,9 +176,10 @@ export const translations = {
     },
     skills: {
       subtitle: "Learning & Growth",
-      title: ["SKILLS", "AND", "PROGRESS"],
+      // Atualizado de "SKILLS AND PROGRESS" para "SKILLS AND STUDY"
+      title: ["SKILLS", "AND", "STUDY"],
       habilidades: "Skills",
-      progresso: "Progress",
+      estudo: "Study",
       footerTitle: ['SOLVING', 'PROBLEMS', 'WITH', 'SOFTWARE', 'THAT', 'IMPACTS', 'THE', 'USER', 'JOURNEY']
     },
     // Nova seção: tecnologias usadas para construir este próprio portfólio

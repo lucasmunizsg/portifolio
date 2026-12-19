@@ -12,6 +12,8 @@ export interface Project {
     description: string;
     // Resumo breve exibido no hover central do card (preenchido posteriormente pelo usuário)
     summary?: string;
+    // Tag de aviso opcional exibida em destaque no card do projeto (ex: "Trabalhando nisso")
+    warningTag?: string;
     technologies: string[];
     repoUrl: string;
     liveUrl?: string;
@@ -38,8 +40,8 @@ export interface Education {
 export interface Skill {
   id: string;
   name: string;
-  // Categoria "Progresso"/"Progress" agrupa habilidades ainda em evolução (ex: POO Inicial)
-  category: 'Linguagem' | 'Interesse' | 'Progresso' | 'Language' | 'Interest' | 'Progress';
+  // Categoria atualizada de "Progresso"/"Progress" para "Estudo"/"Study" (mantém valores antigos por compatibilidade)
+  category: 'Linguagem' | 'Interesse' | 'Estudo' | 'Progresso' | 'Language' | 'Interest' | 'Study' | 'Progress';
   yearLearned: number; // Propriedade para armazenar o ano de início
   // Texto de tempo de uso exibido no mini card (substitui o antigo cálculo de "X anos de exp")
   usageTime: string;

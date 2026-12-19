@@ -136,7 +136,7 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
                     isActive ? 'opacity-100' : 'opacity-0'
                 }`}></div>
 
-                {/* Estrutura Superior: título e rótulo do arquivo, sempre visíveis no topo do card */}
+                {/* Estrutura Superior: título, rótulo do arquivo e tag de aviso opcional, sempre visíveis no topo do card */}
                 <div className="absolute top-10 left-10 right-16 z-10">
                     <span className="font-label text-[10px] text-red-400 uppercase tracking-[0.3em] mb-3 block font-bold" style={{ textShadow: '0 0 10px rgba(239,68,68,0.8)' }}>
                         {t('projects.fileLabel')} 0{index + 1}
@@ -144,6 +144,18 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
                     <h3 className="font-display text-2xl md:text-3xl font-black text-white tracking-tighter uppercase leading-none group-hover:text-red-50 transition-colors">
                         {project.title}
                     </h3>
+                    {/* Tag de aviso para projetos em desenvolvimento/evolução ativa (ex: "Trabalhando nisso" em Licits e Dimax) */}
+                    {project.warningTag && (
+                        <div className="mt-3 inline-flex items-center gap-2 px-2.5 py-1 bg-amber-500/15 border border-amber-400/40 backdrop-blur-sm shadow-[0_0_12px_rgba(245,158,11,0.2)]">
+                            <span className="relative flex h-1.5 w-1.5">
+                                <span className="absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75 animate-ping"></span>
+                                <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-amber-400"></span>
+                            </span>
+                            <span className="font-label text-[9px] uppercase tracking-[0.2em] text-amber-300 font-bold">
+                                {project.warningTag}
+                            </span>
+                        </div>
+                    )}
                 </div>
 
                 {/* Estrutura Central: resumo revelado apenas no hover/ativo (texto preenchido posteriormente) */}

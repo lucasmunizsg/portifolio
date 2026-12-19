@@ -10,9 +10,9 @@
  "langs": {
   "pt": {
    "file": "Currículo-pt-Lucas Muniz.pdf",
-   "title": "Desenvolvedor Front-End | React · TypeScript · Angular",
+   "title": "Desenvolvedor de Software | React · TypeScript · Angular",
    "loc": "Alagoas, Brasil",
-   "summary": "Desenvolvedor Front-End e analista de tecnologia. Combino pensamento analítico e visão de negócio para criar soluções modernas integradas com Inteligência Artificial, unindo React, Angular e Python.",
+   "summary": "Desenvolvedor de Software com foco em front-end (React, TypeScript, Angular) e integração de IA generativa (LLMs). Combino pensamento analítico e visão de negócio para criar aplicações web modernas, do consumo de APIs REST ao banco de dados (PostgreSQL, Firebase), unindo React, Angular e Python.",
    "h": {
     "skills": "Habilidades",
     "exp": "Experiência",
@@ -23,19 +23,23 @@
    "skills": [
     [
      "Front-end",
-     "HTML, CSS, JavaScript (ES6), DOM, TypeScript, React, Angular, Redux"
+     "HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js, Angular, Redux, Tailwind CSS, manipulação do DOM, consumo de APIs REST"
     ],
     [
-     "Dados e back-end",
-     "Python, SQL, NoSQL, MySQL, Power BI, Excel Avançado, Introdução a Machine Learning"
+     "Back-end e dados",
+     "Python, SQL, PostgreSQL, MySQL, NoSQL, Firebase, Power BI, Excel Avançado, Introdução a Machine Learning"
     ],
     [
-     "IA",
-     "OpenAI, Gemini API, Claude"
+     "IA generativa",
+     "integração de LLMs (OpenAI, Gemini API, Claude), engenharia de prompt, assistentes de IA"
     ],
     [
      "Qualidade e processos",
-     "Git, UnitTest, Cypress, Metodologias Ágeis, Computer Science, POO (inicial)"
+     "Git/GitHub, testes unitários, testes E2E (Cypress), Metodologias Ágeis, Ciência da Computação (CS50), POO (inicial)"
+    ],
+    [
+     "Infraestrutura e suporte",
+     "redes, hardware, suporte a sistemas ERP e PDV"
     ],
     [
      "Idiomas",
@@ -51,7 +55,7 @@
      "Manutenção e upgrades da rede e dos computadores."
     ],
     [
-     "Desenvolvedor Front-End",
+     "Desenvolvedor de Software",
      "Freelancer",
      "Remoto",
      "05/2024 – 02/2025",
@@ -184,9 +188,9 @@
   },
   "en": {
    "file": "Currículo-en-Lucas Muniz.pdf",
-   "title": "Front-End Developer | React · TypeScript · Angular",
+   "title": "Software Developer | React · TypeScript · Angular",
    "loc": "Alagoas, Brazil",
-   "summary": "Front-End Developer and technology analyst. I combine analytical thinking and business vision to build modern solutions integrated with Artificial Intelligence, bringing together React, Angular and Python.",
+   "summary": "Software Developer focused on front-end (React, TypeScript, Angular) and generative AI integration (LLMs). I combine analytical thinking and business vision to build modern web applications, from REST API consumption to databases (PostgreSQL, Firebase), bringing together React, Angular and Python.",
    "h": {
     "skills": "Skills",
     "exp": "Experience",
@@ -197,19 +201,23 @@
    "skills": [
     [
      "Front-end",
-     "HTML, CSS, JavaScript (ES6), DOM, TypeScript, React, Angular, Redux"
+     "HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js, Angular, Redux, Tailwind CSS, DOM manipulation, REST API consumption"
     ],
     [
-     "Data and back-end",
-     "Python, SQL, NoSQL, MySQL, Power BI, Advanced Excel, Introduction to Machine Learning"
+     "Back-end and data",
+     "Python, SQL, PostgreSQL, MySQL, NoSQL, Firebase, Power BI, Advanced Excel, Introduction to Machine Learning"
     ],
     [
-     "AI",
-     "OpenAI, Gemini API, Claude"
+     "Generative AI",
+     "LLM integration (OpenAI, Gemini API, Claude), prompt engineering, AI assistants"
     ],
     [
      "Quality and process",
-     "Git, UnitTest, Cypress, Agile Methodologies, Computer Science, OOP (initial)"
+     "Git/GitHub, unit testing, E2E testing (Cypress), Agile Methodologies, Computer Science (CS50), OOP (initial)"
+    ],
+    [
+     "Infrastructure and support",
+     "networking, hardware, ERP and POS systems support"
     ],
     [
      "Languages",
@@ -225,7 +233,7 @@
      "Maintenance and upgrades of network and computers."
     ],
     [
-     "Front-End Developer",
+     "Software Developer",
      "Freelancer",
      "Remote",
      "05/2024 – 02/2025",

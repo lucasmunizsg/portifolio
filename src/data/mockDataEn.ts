@@ -23,20 +23,23 @@ export const projectsDataEn: Project[] = [
     },
     {
         id: "2",
-        // Renamed from "Bidding" to "Oportunidade Certa" (kept as-is, it's a brand name)
-        title: "Oportunidade Certa",
+        // Renomeado de "Oportunidade Certa" para "Licits" (nome próprio da marca), com tag de aviso "Working on it"
+        title: "Licits",
         description: "System for managing bidding processes between companies and public agencies, centralizing the information bidders need to track their active bids. (In production)",
         summary: "",
+        warningTag: "Working on it",
         technologies: ["TypeScript", "Tailwind", "PostgreSQL", "Firebase", "Gemini API"],
         repoUrl: LINKS.github,
+        // Mantém o arquivo de capa existente em public/
         imageUrl: "/Oportunidade Certa.png"
     },
     {
         id: "3",
-        // Renamed from "Walle" to "Dimax"
+        // Projeto "Dimax" com tag de aviso "Working on it"
         title: "Dimax",
         description: "Personal financial management with goals, an AI assistant, and workspaces, with general availability planned. (In production)",
         summary: "",
+        warningTag: "Working on it",
         technologies: ["TypeScript", "Tailwind", "PostgreSQL", "Firebase", "Claude", "Gemini API"],
         repoUrl: LINKS.github,
         imageUrl: "/Dimax.png"
@@ -223,16 +226,18 @@ export const skillsDataEn: Skill[] = [
     { id: "10", name: "SQL & NoSQL", category: "Language", yearLearned: 2021, usageTime: "2+ years of use" },
     { id: "11", name: "Git", category: "Language", yearLearned: 2020, usageTime: "2+ years of use" },
     { id: "12", name: "Python", category: "Language", yearLearned: 2022, usageTime: "2+ years of use" },
-    // Movido para a categoria "Progress": habilidade ainda em evolução
-    { id: "13", name: "OOP", category: "Progress", yearLearned: 2022, usageTime: "2+ years of learning" },
-    { id: "14", name: "UnitTest, Cypress", category: "Progress", yearLearned: 2023, usageTime: "2+ years of learning" },
-    { id: "15", name: "Intro to Machine Learning", category: "Progress", yearLearned: 2023, usageTime: "2+ years of learning" },
-    { id: "16", name: "Computer Science", category: "Progress", yearLearned: 2024, usageTime: "2+ years of learning" },
-    { id: "17", name: "Agile Methodologies", category: "Progress", yearLearned: 2018, usageTime: "2+ years of learning" },
-    { id: "18", name: "Power BI", category: "Progress", yearLearned: 2023, usageTime: "2+ years of learning" },
-    { id: "19", name: "English", category: "Progress", yearLearned: 2025, usageTime: "2+ years of learning" },
+    // Categoria atualizada de "Progress" para "Study": mantém os itens anteriores e adiciona "AI Automation"
+    { id: "13", name: "OOP", category: "Study", yearLearned: 2022, usageTime: "2+ years of learning" },
+    { id: "14", name: "UnitTest, Cypress", category: "Study", yearLearned: 2023, usageTime: "2+ years of learning" },
+    { id: "15", name: "Intro to Machine Learning", category: "Study", yearLearned: 2023, usageTime: "2+ years of learning" },
+    { id: "16", name: "Computer Science", category: "Study", yearLearned: 2024, usageTime: "2+ years of learning" },
+    { id: "17", name: "Agile Methodologies", category: "Study", yearLearned: 2018, usageTime: "2+ years of learning" },
+    { id: "18", name: "Power BI", category: "Study", yearLearned: 2023, usageTime: "2+ years of learning" },
+    { id: "19", name: "English", category: "Study", yearLearned: 2025, usageTime: "2+ years of learning" },
     // Palavra-chave de IA (OpenAI, Gemini, Claude): já usada nos projetos e relevante para triagem de recrutadores/ATS
-    { id: "20", name: "AI Integration (OpenAI, Gemini, Claude)", category: "Language", yearLearned: 2023, usageTime: "2+ years of use" }
+    { id: "20", name: "AI Integration (OpenAI, Gemini, Claude)", category: "Language", yearLearned: 2023, usageTime: "2+ years of use" },
+    // Novo card adicionado à seção de Study (Estudo)
+    { id: "21", name: "AI Automation", category: "Study", yearLearned: 2025, usageTime: "2+ years of learning" }
 ];
 
 export const resumeDataEn: ResumeVersion[] = [

@@ -34,8 +34,9 @@ describe('ProjectsSection', () => {
         },
         {
             id: "2",
-            title: "Project Beta",
+            title: "Licits",
             description: "Description Beta",
+            warningTag: "Trabalhando nisso",
             technologies: ["Vue"],
             repoUrl: "http://github.com/test2",
         }
@@ -48,7 +49,17 @@ describe('ProjectsSection', () => {
             </LanguageProvider>
         );
         expect(screen.getAllByText('Project Alpha')[0]).toBeInTheDocument();
-        expect(screen.getAllByText('Project Beta')[0]).toBeInTheDocument();
+        expect(screen.getAllByText('Licits')[0]).toBeInTheDocument();
+    });
+
+    it('renders warning tag when configured on a project', () => {
+        // Verifica se a tag de aviso ("Trabalhando nisso") aparece nos cards com warningTag definido
+        render(
+            <LanguageProvider>
+                <ProjectsSection projects={mockProjects} />
+            </LanguageProvider>
+        );
+        expect(screen.getAllByText('Trabalhando nisso')[0]).toBeInTheDocument();
     });
 
     it('renders project technologies', () => {

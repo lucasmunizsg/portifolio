@@ -53,7 +53,7 @@ const wordVariantsBlueSingleBlink: Variants = {
     })
 };
 
-// Palavra "PROGRESSO"/"PROGRESS" do título piscando em laranja (255,165,0)
+// Palavra "ESTUDO"/"STUDY" (antigo "PROGRESSO"/"PROGRESS") do título piscando em laranja (255,165,0)
 const wordVariantsOrangeSingleBlink: Variants = {
     hidden: {
         opacity: 0,
@@ -88,7 +88,7 @@ const SkillsAndInterests: React.FC<SkillsAndInterestsProps> = ({ skills }) => {
     );
 
     // Seção "Habilidades" unifica as categorias Linguagem e Interesse,
-    // já que a seção agora se resume a apenas Habilidades e Progresso
+    // já que a seção agora se resume a apenas Habilidades e Estudo
     const habilidades = useMemo(() =>
         sortedSkills.filter(s =>
             (s.category as any) === 'Linguagem' || (s.category as any) === 'Language' ||
@@ -97,14 +97,17 @@ const SkillsAndInterests: React.FC<SkillsAndInterestsProps> = ({ skills }) => {
         [sortedSkills]
     );
 
-    // Categoria "Progresso": habilidades ainda em evolução (ex: POO Inicial)
-    const progresso = useMemo(() =>
-        sortedSkills.filter(s => (s.category as any) === 'Progresso' || (s.category as any) === 'Progress'),
+    // Categoria "Estudo" (antigo "Progresso"): temas e tecnologias em estudo contínuo
+    const estudo = useMemo(() =>
+        sortedSkills.filter(s =>
+            (s.category as any) === 'Estudo' || (s.category as any) === 'Study' ||
+            (s.category as any) === 'Progresso' || (s.category as any) === 'Progress'
+        ),
         [sortedSkills]
     );
 
-    // Tema de cor por seção: Habilidades em azul (0,0,255), Progresso em laranja (255,165,0)
-    const SkillCard = ({ skill, theme }: { skill: Skill; theme: 'habilidades' | 'progresso' }) => {
+    // Tema de cor por seção: Habilidades em azul (0,0,255), Estudo em laranja (255,165,0)
+    const SkillCard = ({ skill, theme }: { skill: Skill; theme: 'habilidades' | 'estudo' }) => {
         const isLanguage = (skill.category as any) === 'Linguagem' || (skill.category as any) === 'Language';
         const isHabilidades = theme === 'habilidades';
 
@@ -174,7 +177,7 @@ const SkillsAndInterests: React.FC<SkillsAndInterestsProps> = ({ skills }) => {
                             viewport={{ once: true, margin: "-10%" }}
                         >
                             {(t('skills.title') as string[]).map((word, i) => {
-                                // Palavra "Habilidades" (índice 0) em azul, "Progresso" (índice 2) em laranja
+                                // Palavra "Habilidades" (índice 0) em azul, "Estudo" (índice 2) em laranja
                                 const variant = i === 0 ? wordVariantsBlueSingleBlink : i === 2 ? wordVariantsOrangeSingleBlink : wordVariantsSingleBlink;
                                 const colorClass = i === 0 ? 'text-[#0000ff]' : i === 2 ? 'text-[#ffa500]' : 'text-white';
                                 return (
@@ -209,18 +212,18 @@ const SkillsAndInterests: React.FC<SkillsAndInterestsProps> = ({ skills }) => {
                     </div>
                 </div>
 
-                {/* Progresso Section: tema laranja (255,165,0), habilidades ainda em evolução (ex: POO Inicial) */}
-                {progresso.length > 0 && (
+                {/* Estudo Section (antigo Progresso): tema laranja (255,165,0), temas em estudo contínuo */}
+                {estudo.length > 0 && (
                     <div className="flex flex-col gap-8 mt-8">
                         <div className="flex items-center gap-4">
                             <h3 className="font-display text-xl font-bold text-[#ffa500]/70 uppercase tracking-[0.2em]">
-                                {t('skills.progresso')}
+                                {t('skills.estudo')}
                             </h3>
                             <div className="h-[1px] flex-grow bg-[#ffa500]/10"></div>
                         </div>
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-                            {progresso.map((skill) => (
-                                <SkillCard key={skill.id} skill={skill} theme="progresso" />
+                            {estudo.map((skill) => (
+                                <SkillCard key={skill.id} skill={skill} theme="estudo" />
                             ))}
                         </div>
                     </div>

@@ -24,20 +24,23 @@ export const projectsData: Project[] = [
     },
     {
         id: "2",
-        // Renomeado de "Bidding" para "Oportunidade Certa"
-        title: "Oportunidade Certa",
+        // Renomeado de "Oportunidade Certa" para "Licits", com tag de aviso "Trabalhando nisso"
+        title: "Licits",
         description: "Sistema para gerenciamento de licitações entre empresas e órgãos públicos, centralizando as informações para os licitantes acompanharem suas licitações ativas. (Em produção)",
         summary: "",
+        warningTag: "Trabalhando nisso",
         technologies: ["TypeScript", "Tailwind", "PostgreSQL", "Firebase", "Gemini API"],
         repoUrl: LINKS.github,
+        // Mantém o arquivo de capa existente em public/
         imageUrl: "/Oportunidade Certa.png"
     },
     {
         id: "3",
-        // Renomeado de "Walle" para "Dimax"
+        // Projeto "Dimax" com tag de aviso "Trabalhando nisso"
         title: "Dimax",
         description: "Gestão financeira pessoal com metas, assistente de IA e workspaces, com disponibilidade geral futura. (Em produção)",
         summary: "",
+        warningTag: "Trabalhando nisso",
         technologies: ["TypeScript", "Tailwind", "PostgreSQL", "Firebase", "Claude", "Gemini API"],
         repoUrl: LINKS.github,
         imageUrl: "/Dimax.png"
@@ -225,16 +228,18 @@ export const skillsData: Skill[] = [
     { id: "10", name: "SQL & NoSQL", category: "Linguagem", yearLearned: 2021, usageTime: "+ de 2 anos de uso" },
     { id: "11", name: "Git", category: "Linguagem", yearLearned: 2020, usageTime: "+ de 2 anos de uso" },
     { id: "12", name: "Python", category: "Linguagem", yearLearned: 2022, usageTime: "+ de 2 anos de uso" },
-    // Movido para a categoria "Progresso": habilidade ainda em evolução
-    { id: "13", name: "POO", category: "Progresso", yearLearned: 2022, usageTime: "+ de 2 anos de aprendizado" },
-    { id: "14", name: "UnitTest, Cypress", category: "Progresso", yearLearned: 2023, usageTime: "+ de 2 anos de aprendizado" },
-    { id: "15", name: "Introdução a Machine Learning", category: "Progresso", yearLearned: 2023, usageTime: "+ de 2 anos de aprendizado" },
-    { id: "16", name: "Computer Science", category: "Progresso", yearLearned: 2024, usageTime: "+ de 2 anos de aprendizado" },
-    { id: "17", name: "Metodologias Ágeis", category: "Progresso", yearLearned: 2018, usageTime: "+ de 2 anos de aprendizado" },
-    { id: "18", name: "Power BI", category: "Progresso", yearLearned: 2023, usageTime: "+ de 2 anos de aprendizado" },
-    { id: "19", name: "Inglês", category: "Progresso", yearLearned: 2025, usageTime: "+ de 2 anos de aprendizado" },
+    // Categoria atualizada de "Progresso" para "Estudo": mantém os itens anteriores e adiciona "Automação com IA"
+    { id: "13", name: "POO", category: "Estudo", yearLearned: 2022, usageTime: "+ de 2 anos de aprendizado" },
+    { id: "14", name: "UnitTest, Cypress", category: "Estudo", yearLearned: 2023, usageTime: "+ de 2 anos de aprendizado" },
+    { id: "15", name: "Introdução a Machine Learning", category: "Estudo", yearLearned: 2023, usageTime: "+ de 2 anos de aprendizado" },
+    { id: "16", name: "Computer Science", category: "Estudo", yearLearned: 2024, usageTime: "+ de 2 anos de aprendizado" },
+    { id: "17", name: "Metodologias Ágeis", category: "Estudo", yearLearned: 2018, usageTime: "+ de 2 anos de aprendizado" },
+    { id: "18", name: "Power BI", category: "Estudo", yearLearned: 2023, usageTime: "+ de 2 anos de aprendizado" },
+    { id: "19", name: "Inglês", category: "Estudo", yearLearned: 2025, usageTime: "+ de 2 anos de aprendizado" },
     // Palavra-chave de IA (OpenAI, Gemini, Claude): já usada nos projetos e relevante para triagem de recrutadores/ATS
-    { id: "20", name: "Integração de IA (OpenAI, Gemini, Claude)", category: "Linguagem", yearLearned: 2023, usageTime: "+ de 2 anos de uso" }
+    { id: "20", name: "Integração de IA (OpenAI, Gemini, Claude)", category: "Linguagem", yearLearned: 2023, usageTime: "+ de 2 anos de uso" },
+    // Novo card adicionado à seção de Estudo
+    { id: "21", name: "Automação com IA", category: "Estudo", yearLearned: 2025, usageTime: "+ de 2 anos de aprendizado" }
 ];
 
 

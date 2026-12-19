@@ -26,10 +26,11 @@ export const projectsData: Project[] = [
         id: "2",
         // Renomeado de "Oportunidade Certa" para "Licits", com tag de aviso "Trabalhando nisso"
         title: "Licits",
-        description: "Sistema para gerenciamento de licitações entre empresas e órgãos públicos, centralizando as informações para os licitantes acompanharem suas licitações ativas. (Em produção)",
+        // Descrição e stack atualizadas a partir do levantamento do repositório (Habilidades-Licits-Dimax.md)
+        description: "SaaS B2B que monitora as contratações do PNCP e avisa as empresas fornecedoras das oportunidades que batem com seus alertas, com funil de acompanhamento, dossiê em PDF e análise de editais com IA. (Em produção)",
         summary: "",
         warningTag: "Trabalhando nisso",
-        technologies: ["TypeScript", "Tailwind", "PostgreSQL", "Firebase", "Gemini API"],
+        technologies: ["React", "TypeScript", "Tailwind", "FastAPI", "Python", "PostgreSQL", "Supabase", "Docker", "Claude", "Gemini", "Maritaca"],
         repoUrl: LINKS.github,
         // Mantém o arquivo de capa existente em public/
         imageUrl: "/Oportunidade Certa.png"
@@ -38,10 +39,11 @@ export const projectsData: Project[] = [
         id: "3",
         // Projeto "Dimax" com tag de aviso "Trabalhando nisso"
         title: "Dimax",
-        description: "Gestão financeira pessoal com metas, assistente de IA e workspaces, com disponibilidade geral futura. (Em produção)",
+        // Descrição e stack atualizadas a partir do levantamento do repositório (Habilidades-Licits-Dimax.md)
+        description: "PWA de finanças pessoais e compartilhadas (workspaces) com cartões e faturas, Open Finance, cobrança recorrente e assistente de IA com tool calling.",
         summary: "",
         warningTag: "Trabalhando nisso",
-        technologies: ["TypeScript", "Tailwind", "PostgreSQL", "Firebase", "Claude", "Gemini API"],
+        technologies: ["React", "TypeScript", "Tailwind", "Firebase", "Vercel", "PWA", "Open Finance", "Gemini"],
         repoUrl: LINKS.github,
         imageUrl: "/Dimax.png"
     },
@@ -237,9 +239,19 @@ export const skillsData: Skill[] = [
     { id: "18", name: "Power BI", category: "Estudo", yearLearned: 2023, usageTime: "+ de 2 anos de aprendizado" },
     { id: "19", name: "Inglês", category: "Estudo", yearLearned: 2025, usageTime: "+ de 2 anos de aprendizado" },
     // Palavra-chave de IA (OpenAI, Gemini, Claude): já usada nos projetos e relevante para triagem de recrutadores/ATS
-    { id: "20", name: "Integração de IA (OpenAI, Gemini, Claude)", category: "Linguagem", yearLearned: 2023, usageTime: "+ de 2 anos de uso" },
+    // Renomeado para o termo buscado por recrutadores: "Engenharia de IA e de Prompt"
+    { id: "20", name: "Engenharia de IA e de Prompt (Claude, Gemini, OpenAI)", category: "Linguagem", yearLearned: 2023, usageTime: "+ de 2 anos de uso" },
     // Novo card adicionado à seção de Estudo
-    { id: "21", name: "Automação com IA", category: "Estudo", yearLearned: 2025, usageTime: "+ de 2 anos de aprendizado" }
+    { id: "21", name: "Automação com IA", category: "Estudo", yearLearned: 2025, usageTime: "+ de 2 anos de aprendizado" },
+    // Novos cards vindos do Licits e do Dimax. O tempo de uso cita o projeto, pois as datas ainda não foram levantadas;
+    // yearLearned serve só para ordenar os cards
+    { id: "22", name: "Arquitetura de Software", category: "Linguagem", yearLearned: 2025, usageTime: "Licits e Dimax (camadas, multi-tenant, ADRs)" },
+    { id: "23", name: "FastAPI", category: "Linguagem", yearLearned: 2025, usageTime: "Em produção no Licits" },
+    { id: "24", name: "PostgreSQL & Supabase", category: "Linguagem", yearLearned: 2025, usageTime: "Em produção no Licits" },
+    { id: "25", name: "Firebase", category: "Linguagem", yearLearned: 2025, usageTime: "Usado no Dimax" },
+    { id: "26", name: "Docker & GitHub Actions", category: "Linguagem", yearLearned: 2025, usageTime: "Deploy e CI do Licits e Dimax" },
+    { id: "27", name: "Testes (Pytest, Vitest, Playwright)", category: "Linguagem", yearLearned: 2025, usageTime: "Cerca de 4.000 testes no Licits e Dimax" },
+    { id: "28", name: "Ciência de Dados com Python", category: "Estudo", yearLearned: 2023, usageTime: "Bootcamp DIO e prêmio Santander" }
 ];
 
 

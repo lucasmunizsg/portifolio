@@ -10,36 +10,57 @@
  "langs": {
   "pt": {
    "file": "Currículo-pt-Lucas Muniz.pdf",
-   "title": "Desenvolvedor de Software | React · TypeScript · Angular",
+   "title": "Desenvolvedor de Software Full Stack | Engenharia de IA e de Prompt",
    "loc": "Alagoas, Brasil",
-   "summary": "Desenvolvedor de Software com foco em front-end (React, TypeScript, Angular) e integração de IA generativa (LLMs). Combino pensamento analítico e visão de negócio para criar aplicações web modernas, do consumo de APIs REST ao banco de dados (PostgreSQL, Firebase), unindo React, Angular e Python.",
+   "summary": "Desenvolvedor de Software full stack, criador de dois produtos SaaS (Licits, em produção, e Dimax), com foco em engenharia de IA e engenharia de prompt: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals e controle de custo. Experiência em arquitetura de software (camadas, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python e serverless, PostgreSQL/Supabase e Firebase, com base em ciência de dados com Python.",
    "h": {
     "skills": "Habilidades",
     "exp": "Experiência",
     "edu": "Educação",
-    "proj": "Projetos",
-    "other": "Outros"
+    "proj": "Outros projetos",
+    "other": "Outros",
+    "feat": "Projetos em destaque"
    },
    "skills": [
     [
+     "Linguagens",
+     "TypeScript, JavaScript (ES6+), Python, SQL, HTML5, CSS3"
+    ],
+    [
      "Front-end",
-     "HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js, Angular, Redux, Tailwind CSS, manipulação do DOM, consumo de APIs REST"
+     "React.js, Angular, Vite, Tailwind CSS, shadcn/ui, Radix UI, TanStack Query, React Hook Form, Zod, Redux, Framer Motion, PWA, Service Workers, Web Push, design system"
     ],
     [
-     "Back-end e dados",
-     "Python, SQL, PostgreSQL, MySQL, NoSQL, Firebase, Power BI, Excel Avançado, Introdução a Machine Learning"
+     "Back-end",
+     "FastAPI, SQLAlchemy (async), Pydantic, Node.js serverless, APIs REST, webhooks, jobs agendados, rate limiting, geração de PDF"
     ],
     [
-     "IA generativa",
-     "integração de LLMs (OpenAI, Gemini API, Claude), engenharia de prompt, assistentes de IA"
+     "Engenharia de IA e de Prompt",
+     "LLMs (Claude, Gemini, Maritaca, OpenAI), engenharia de prompt, arquitetura multi-provedor com fallback, tool calling, Vercel AI SDK, grounding, defesa contra prompt injection, avaliação de modelos (evals), controle de custo de tokens"
     ],
     [
-     "Qualidade e processos",
-     "Git/GitHub, testes unitários, testes E2E (Cypress), Metodologias Ágeis, Ciência da Computação (CS50), POO (inicial)"
+     "Dados",
+     "PostgreSQL, Supabase (Auth, RLS, pg_cron, Vault), Firebase (Firestore, Security Rules), MySQL, NoSQL, modelagem multi-tenant, pipelines de ingestão de dados, ciência de dados com Python, Power BI, Excel Avançado, introdução a Machine Learning"
     ],
     [
-     "Infraestrutura e suporte",
-     "redes, hardware, suporte a sistemas ERP e PDV"
+     "Arquitetura e processo",
+     "arquitetura de software em camadas, injeção de dependência, ADRs, Spec-Driven Development, TDD, Conventional Commits, Git flow, Metodologias Ágeis, desenvolvimento com agentes de IA (Claude Code, subagentes)"
+    ],
+    [
+     "Qualidade",
+     "Pytest, Vitest, Testing Library, Playwright, axe-core, Cypress, testes unitários, E2E e de regressão visual, WCAG 2.2 AA"
+    ],
+    [
+     "Cloud, DevOps e segurança",
+     "Vercel, Render, Docker, Docker Compose, GitHub Actions, Git/GitHub, Sentry, LGPD, OWASP, JWT, gitleaks, CSP/HSTS"
+    ],
+    [
+     "Integrações",
+     "PNCP (dados públicos), Open Finance (Pluggy), Stripe, AbacatePay, Resend"
+    ],
+    [
+     "Infraestrutura e fundamentos",
+     "redes, hardware, suporte a ERP e PDV, Ciência da Computação (CS50), POO"
     ],
     [
      "Idiomas",
@@ -58,7 +79,7 @@
      "Desenvolvedor de Software",
      "Freelancer",
      "Remoto",
-     "05/2024 – 02/2025",
+     "05/2024 – Atual",
      "Melhorias em sistemas internos de desenvolvimento."
     ],
     [
@@ -144,15 +165,7 @@
      "plataforma de gestão de aulas para professores autônomos."
     ],
     [
-     "Bidding",
-     "gestão de licitações entre empresas e órgãos públicos, centralizando informações e o acompanhamento de licitações ativas."
-    ],
-    [
-     "Walle",
-     "gestão de gastos pessoais, metas, assistente de IA e workspaces, com disponibilidade geral futura."
-    ],
-    [
-     "Assistente Agropecuário",
+     "Agrogest",
      "gestão de recursos e propostas para empresas intermediárias do setor agropecuário, com assistente de IA e fluxos de trabalho."
     ]
    ],
@@ -184,43 +197,86 @@
     ]
    ],
    "other": "Prêmio: vencedor do 4º Bootcamp Santander Ciência de Dados com Python (10/2023).",
-   "gaps_title": "Em desenvolvimento"
+   "gaps_title": "Em desenvolvimento",
+   "featured": [
+    {
+     "name": "Licits — SaaS B2B de monitoramento de licitações públicas",
+     "role": "Fundador e desenvolvedor full stack · em produção",
+     "bullets": [
+      "Plataforma de ponta a ponta que coleta contratações do PNCP e avisa as empresas fornecedoras das oportunidades que batem com seus alertas, com funil de acompanhamento, dossiê em PDF e resumo diário por e-mail.",
+      "API em FastAPI assíncrono (SQLAlchemy 2.0, PostgreSQL/Supabase) em camadas Router → Service → Repository, com pipeline de ingestão resiliente (rate limit, retry com backoff) e jobs agendados com pg_cron.",
+      "Análise de editais com LLMs (Claude, Gemini e Maritaca): fallback entre provedores, teto de custo, checagem contra o texto original (grounding), defesa contra prompt injection e avaliação offline de modelos (evals).",
+      "Cerca de 1.200 testes de backend com cobertura mínima de 80%, CI com gates de segurança, acessibilidade WCAG 2.2 AA (Playwright + axe) e deploy na Vercel e no Render via Docker."
+     ]
+    },
+    {
+     "name": "Dimax — Gestão financeira pessoal e compartilhada (PWA)",
+     "role": "Fundador e desenvolvedor full stack",
+     "bullets": [
+      "PWA em React + TypeScript com Firebase (Firestore em tempo real) e APIs serverless na Vercel, em workspaces compartilhados (multi-tenant) com isolamento de dados testado no emulador.",
+      "Open Finance (Pluggy) por webhooks idempotentes, com classificação de transações, detecção de duplicados e conciliação de faturas e transferências.",
+      "Cobrança recorrente (AbacatePay), feature gating por plano no servidor, notificações Web Push e assistente com Gemini e tool calling.",
+      "LGPD: exclusão de conta, anonimização e revogação de consentimento com testes de integração; cerca de 2.800 testes em Vitest, CI com gitleaks e npm audit, decisões registradas em ADRs."
+     ]
+    }
+   ]
   },
   "en": {
    "file": "Currículo-en-Lucas Muniz.pdf",
-   "title": "Software Developer | React · TypeScript · Angular",
+   "title": "Full-Stack Software Developer | AI & Prompt Engineering",
    "loc": "Alagoas, Brazil",
-   "summary": "Software Developer focused on front-end (React, TypeScript, Angular) and generative AI integration (LLMs). I combine analytical thinking and business vision to build modern web applications, from REST API consumption to databases (PostgreSQL, Firebase), bringing together React, Angular and Python.",
+   "summary": "Full-stack Software Developer who built two SaaS products (Licits, in production, and Dimax), focused on AI engineering and prompt engineering: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals and cost control. Experience in software architecture (layered, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python and serverless, PostgreSQL/Supabase and Firebase, with a background in data science with Python.",
    "h": {
     "skills": "Skills",
     "exp": "Experience",
     "edu": "Education",
-    "proj": "Projects",
-    "other": "Other"
+    "proj": "Other projects",
+    "other": "Other",
+    "feat": "Featured projects"
    },
    "skills": [
     [
-     "Front-end",
-     "HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js, Angular, Redux, Tailwind CSS, DOM manipulation, REST API consumption"
-    ],
-    [
-     "Back-end and data",
-     "Python, SQL, PostgreSQL, MySQL, NoSQL, Firebase, Power BI, Advanced Excel, Introduction to Machine Learning"
-    ],
-    [
-     "Generative AI",
-     "LLM integration (OpenAI, Gemini API, Claude), prompt engineering, AI assistants"
-    ],
-    [
-     "Quality and process",
-     "Git/GitHub, unit testing, E2E testing (Cypress), Agile Methodologies, Computer Science (CS50), OOP (initial)"
-    ],
-    [
-     "Infrastructure and support",
-     "networking, hardware, ERP and POS systems support"
-    ],
-    [
      "Languages",
+     "TypeScript, JavaScript (ES6+), Python, SQL, HTML5, CSS3"
+    ],
+    [
+     "Front-end",
+     "React.js, Angular, Vite, Tailwind CSS, shadcn/ui, Radix UI, TanStack Query, React Hook Form, Zod, Redux, Framer Motion, PWA, Service Workers, Web Push, design system"
+    ],
+    [
+     "Back-end",
+     "FastAPI, SQLAlchemy (async), Pydantic, Node.js serverless, REST APIs, webhooks, scheduled jobs, rate limiting, PDF generation"
+    ],
+    [
+     "AI & Prompt Engineering",
+     "LLMs (Claude, Gemini, Maritaca, OpenAI), prompt engineering, multi-provider architecture with fallback, tool calling, Vercel AI SDK, grounding, prompt-injection defenses, model evaluation (evals), token cost control"
+    ],
+    [
+     "Data",
+     "PostgreSQL, Supabase (Auth, RLS, pg_cron, Vault), Firebase (Firestore, Security Rules), MySQL, NoSQL, multi-tenant data modeling, data ingestion pipelines, data science with Python, Power BI, Advanced Excel, intro to Machine Learning"
+    ],
+    [
+     "Architecture & process",
+     "layered software architecture, dependency injection, ADRs, Spec-Driven Development, TDD, Conventional Commits, Git flow, Agile, AI-agent-assisted development (Claude Code, subagents)"
+    ],
+    [
+     "Quality",
+     "Pytest, Vitest, Testing Library, Playwright, axe-core, Cypress, unit, E2E and visual regression testing, WCAG 2.2 AA"
+    ],
+    [
+     "Cloud, DevOps & security",
+     "Vercel, Render, Docker, Docker Compose, GitHub Actions, Git/GitHub, Sentry, LGPD (Brazilian GDPR), OWASP, JWT, gitleaks, CSP/HSTS"
+    ],
+    [
+     "Integrations",
+     "PNCP (public data), Open Finance (Pluggy), Stripe, AbacatePay, Resend"
+    ],
+    [
+     "Infrastructure & fundamentals",
+     "networking, hardware, ERP and POS support, Computer Science (CS50), OOP"
+    ],
+    [
+     "Languages (spoken)",
      "Portuguese (native), English (in progress)"
     ]
    ],
@@ -236,7 +292,7 @@
      "Software Developer",
      "Freelancer",
      "Remote",
-     "05/2024 – 02/2025",
+     "05/2024 – Present",
      "Improvements to internal development systems."
     ],
     [
@@ -322,15 +378,7 @@
      "class management platform for independent teachers."
     ],
     [
-     "Bidding",
-     "management of bids between companies and public agencies, centralizing information and tracking of active bids."
-    ],
-    [
-     "Walle",
-     "personal expense management, goals, AI assistant and workspaces, with general availability planned."
-    ],
-    [
-     "Agricultural Assistant",
+     "Agrogest",
      "resource and proposal management for intermediary companies in the agricultural sector, with AI assistant and workflows."
     ]
    ],
@@ -362,7 +410,29 @@
     ]
    ],
    "other": "Award: winner of the 4th Santander Data Science with Python Bootcamp (10/2023).",
-   "gaps_title": "In progress"
+   "gaps_title": "In progress",
+   "featured": [
+    {
+     "name": "Licits — B2B SaaS for public procurement monitoring",
+     "role": "Founder & Full-Stack Developer · in production",
+     "bullets": [
+      "Built end-to-end a platform that ingests Brazil's national public procurement portal (PNCP) and alerts suppliers to matching bids, with a bid pipeline, PDF dossiers and daily e-mail digests.",
+      "Designed an async FastAPI backend (SQLAlchemy 2.0, PostgreSQL/Supabase) with a layered Router → Service → Repository architecture, a resilient ingestion pipeline (rate limiting, exponential backoff) and pg_cron scheduled jobs.",
+      "Shipped LLM-powered tender analysis across Claude, Gemini and Maritaca, with provider fallback, cost ceilings, source grounding, prompt-injection defenses and offline model evals.",
+      "About 1,200 backend tests with an 80% coverage floor, CI security gates, WCAG 2.2 AA accessibility tests (Playwright + axe) and Docker deploys on Render and Vercel."
+     ]
+    },
+    {
+     "name": "Dimax — Personal & shared finance PWA",
+     "role": "Founder & Full-Stack Developer",
+     "bullets": [
+      "React + TypeScript PWA on Firebase (real-time Firestore) and Vercel serverless functions, with multi-tenant workspaces and emulator-tested security rules.",
+      "Open Finance (Pluggy) through idempotent webhooks, with transaction classification, duplicate detection and card-bill and transfer reconciliation.",
+      "Recurring billing (AbacatePay), server-side plan gating, Web Push notifications and a Gemini assistant with tool calling.",
+      "LGPD compliance with account deletion, anonymization and consent revocation covered by integration tests; about 2,800 Vitest tests, CI with gitleaks and npm audit, ADRs."
+     ]
+    }
+   ]
   }
  }
 }

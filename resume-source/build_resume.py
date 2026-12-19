@@ -2,7 +2,7 @@
 """Gera currículos (PDF + DOCX) a partir de resume_master.json (fonte única, PT/EN).
 
 Uso:
-  python3 build_resume.py                       -> versões padrão PT e EN (pasta ./out)
+  python3 build_resume.py                       -> versões padrão PT e EN (pasta ./out), até 2 páginas
   python3 build_resume.py --variant vaga.json   -> versão adaptada a uma vaga
 
 Formato do variant (todos os campos opcionais, exceto lang):
@@ -17,7 +17,7 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.colors import HexColor
 from reportlab.lib.units import mm
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, HRFlowable
+from reportlab.platypus import CondPageBreak, SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, HRFlowable
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 
@@ -38,6 +38,8 @@ st = {"name": S("n", fontName="B", fontSize=20, leading=23, alignment=1),
       "h": S("h", fontName="B", fontSize=10, leading=12, textColor=ACC, spaceBefore=5),
       "row": S("r"), "rowr": S("rr", alignment=2, fontName="B"),
       "it": S("i", fontName="I", textColor=HexColor("#444444"))}
+# Bullet com recuo para as linhas quebradas dos projetos em destaque
+bullet = S("bl", leftIndent=8, firstLineIndent=-6)
 
 def prepare(lang, variant=None):
     d = json.loads(json.dumps(M["langs"][lang]))   # cópia
@@ -59,6 +61,8 @@ def contact_line(d):
 def build_pdf(d, path):
     out = []; W = A4[0] - 28*mm
     def section(t):
+        # Evita título de seção órfão no rodapé da página
+        out.append(CondPageBreak(25*mm))
         out.append(Paragraph(t.upper(), st["h"])); out.append(HRFlowable(width="100%", thickness=0.6, color=ACC, spaceBefore=1, spaceAfter=3))
     def table(rows, cw, pad):
         t = Table(rows, colWidths=cw)
@@ -67,6 +71,13 @@ def build_pdf(d, path):
     out += [Paragraph("Lucas Muniz", st["name"]), Paragraph(d["title"], st["ttl"]), Paragraph(contact_line(d), st["ct"]), Spacer(1,3), Paragraph(d["summary"], base)]
     section(d["h"]["skills"])
     for k, v in d["skills"]: out.append(Paragraph(f"<b>{k}:</b> {v}", base))
+    # Projetos em destaque (Licits, Dimax): nome, papel e bullets de impacto, antes da experiência
+    if d.get("featured"):
+        section(d["h"]["feat"])
+        for f in d["featured"]:
+            out.append(Paragraph(f"<b>{f['name']}</b> <font color='#555555'>· {f['role']}</font>", st["row"]))
+            for b in f["bullets"]: out.append(Paragraph(f"• {b}", bullet))
+            out.append(Spacer(1, 2))
     section(d["h"]["exp"])
     for role, co, city, dates, desc in d["exp"]:
         out.append(table([[Paragraph(f"<b>{role}</b> — {co} <font color='#555555'>({city})</font>", st["row"]), Paragraph(dates, st["rowr"])]], [W-38*mm, 38*mm], 1.5))
@@ -115,6 +126,12 @@ def build_docx(d, path):
     para(d["summary"])
     head(d["h"]["skills"])
     for k, v in d["skills"]: rich(k + ": ", v)
+    # Projetos em destaque (mesmo conteúdo do PDF)
+    if d.get("featured"):
+        head(d["h"]["feat"])
+        for f in d["featured"]:
+            rich(f["name"], f" · {f['role']}")
+            for b in f["bullets"]: para("• " + b)
     head(d["h"]["exp"])
     for role, co, city, dates, desc in d["exp"]:
         rich(role, f" — {co} ({city}) | {dates}")

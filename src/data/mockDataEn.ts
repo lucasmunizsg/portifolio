@@ -25,10 +25,11 @@ export const projectsDataEn: Project[] = [
         id: "2",
         // Renomeado de "Oportunidade Certa" para "Licits" (nome próprio da marca), com tag de aviso "Working on it"
         title: "Licits",
-        description: "System for managing bidding processes between companies and public agencies, centralizing the information bidders need to track their active bids. (In production)",
+        // Descrição e stack atualizadas a partir do levantamento do repositório (Habilidades-Licits-Dimax.md)
+        description: "B2B SaaS that monitors Brazil's public procurement portal (PNCP) and alerts suppliers to matching bids, with a bid pipeline, PDF dossiers and AI-powered tender analysis. (In production)",
         summary: "",
         warningTag: "Working on it",
-        technologies: ["TypeScript", "Tailwind", "PostgreSQL", "Firebase", "Gemini API"],
+        technologies: ["React", "TypeScript", "Tailwind", "FastAPI", "Python", "PostgreSQL", "Supabase", "Docker", "Claude", "Gemini", "Maritaca"],
         repoUrl: LINKS.github,
         // Mantém o arquivo de capa existente em public/
         imageUrl: "/Oportunidade Certa.png"
@@ -37,10 +38,11 @@ export const projectsDataEn: Project[] = [
         id: "3",
         // Projeto "Dimax" com tag de aviso "Working on it"
         title: "Dimax",
-        description: "Personal financial management with goals, an AI assistant, and workspaces, with general availability planned. (In production)",
+        // Descrição e stack atualizadas a partir do levantamento do repositório (Habilidades-Licits-Dimax.md)
+        description: "Personal and shared finance PWA (workspaces) with cards and bills, Open Finance, recurring billing and an AI assistant with tool calling.",
         summary: "",
         warningTag: "Working on it",
-        technologies: ["TypeScript", "Tailwind", "PostgreSQL", "Firebase", "Claude", "Gemini API"],
+        technologies: ["React", "TypeScript", "Tailwind", "Firebase", "Vercel", "PWA", "Open Finance", "Gemini"],
         repoUrl: LINKS.github,
         imageUrl: "/Dimax.png"
     },
@@ -235,9 +237,19 @@ export const skillsDataEn: Skill[] = [
     { id: "18", name: "Power BI", category: "Study", yearLearned: 2023, usageTime: "2+ years of learning" },
     { id: "19", name: "English", category: "Study", yearLearned: 2025, usageTime: "2+ years of learning" },
     // Palavra-chave de IA (OpenAI, Gemini, Claude): já usada nos projetos e relevante para triagem de recrutadores/ATS
-    { id: "20", name: "AI Integration (OpenAI, Gemini, Claude)", category: "Language", yearLearned: 2023, usageTime: "2+ years of use" },
+    // Renomeado para o termo buscado por recrutadores: "AI & Prompt Engineering"
+    { id: "20", name: "AI & Prompt Engineering (Claude, Gemini, OpenAI)", category: "Language", yearLearned: 2023, usageTime: "2+ years of use" },
     // Novo card adicionado à seção de Study (Estudo)
-    { id: "21", name: "AI Automation", category: "Study", yearLearned: 2025, usageTime: "2+ years of learning" }
+    { id: "21", name: "AI Automation", category: "Study", yearLearned: 2025, usageTime: "2+ years of learning" },
+    // Novos cards vindos do Licits e do Dimax. O tempo de uso cita o projeto, pois as datas ainda não foram levantadas;
+    // yearLearned serve só para ordenar os cards
+    { id: "22", name: "Software Architecture", category: "Language", yearLearned: 2025, usageTime: "Licits & Dimax (layered, multi-tenant, ADRs)" },
+    { id: "23", name: "FastAPI", category: "Language", yearLearned: 2025, usageTime: "In production at Licits" },
+    { id: "24", name: "PostgreSQL & Supabase", category: "Language", yearLearned: 2025, usageTime: "In production at Licits" },
+    { id: "25", name: "Firebase", category: "Language", yearLearned: 2025, usageTime: "Used in Dimax" },
+    { id: "26", name: "Docker & GitHub Actions", category: "Language", yearLearned: 2025, usageTime: "Deploy & CI for Licits and Dimax" },
+    { id: "27", name: "Testing (Pytest, Vitest, Playwright)", category: "Language", yearLearned: 2025, usageTime: "About 4,000 tests across Licits and Dimax" },
+    { id: "28", name: "Data Science with Python", category: "Study", yearLearned: 2023, usageTime: "DIO bootcamp & Santander award" }
 ];
 
 export const resumeDataEn: ResumeVersion[] = [

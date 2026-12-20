@@ -27,7 +27,7 @@ export const projectsData: Project[] = [
         // Renomeado de "Oportunidade Certa" para "Licits", com tag de aviso "Trabalhando nisso"
         title: "Licits",
         // Descrição e stack atualizadas a partir do levantamento do repositório (Habilidades-Licits-Dimax.md)
-        description: "SaaS B2B que monitora as contratações do PNCP e avisa as empresas fornecedoras das oportunidades que batem com seus alertas, com funil de acompanhamento, dossiê em PDF e análise de editais com IA. (Em produção)",
+        description: "SaaS B2B que monitora as contratações do PNCP e avisa as empresas fornecedoras das oportunidades que batem com seus alertas, com funil de acompanhamento, dossiê em PDF e análise de editais com IA. Desde 03/2026; pré-lançamento, já em uso real pela minha empresa.",
         summary: "",
         warningTag: "Trabalhando nisso",
         technologies: ["React", "TypeScript", "Tailwind", "FastAPI", "Python", "PostgreSQL", "Supabase", "Docker", "Claude", "Gemini", "Maritaca"],
@@ -40,7 +40,7 @@ export const projectsData: Project[] = [
         // Projeto "Dimax" com tag de aviso "Trabalhando nisso"
         title: "Dimax",
         // Descrição e stack atualizadas a partir do levantamento do repositório (Habilidades-Licits-Dimax.md)
-        description: "PWA de finanças pessoais e compartilhadas (workspaces) com cartões e faturas, Open Finance, cobrança recorrente e assistente de IA com tool calling.",
+        description: "PWA de finanças pessoais e compartilhadas (workspaces) com cartões e faturas, Open Finance, cobrança recorrente e assistente de IA com tool calling. Desde 11/2025; pré-lançamento, já em uso real nas minhas finanças e de membros convidados.",
         summary: "",
         warningTag: "Trabalhando nisso",
         technologies: ["React", "TypeScript", "Tailwind", "Firebase", "Vercel", "PWA", "Open Finance", "Gemini"],
@@ -246,8 +246,8 @@ export const skillsData: Skill[] = [
     // Novos cards vindos do Licits e do Dimax. O tempo de uso cita o projeto, pois as datas ainda não foram levantadas;
     // yearLearned serve só para ordenar os cards
     { id: "22", name: "Arquitetura de Software", category: "Linguagem", yearLearned: 2025, usageTime: "Licits e Dimax (camadas, multi-tenant, ADRs)" },
-    { id: "23", name: "FastAPI", category: "Linguagem", yearLearned: 2025, usageTime: "Em produção no Licits" },
-    { id: "24", name: "PostgreSQL & Supabase", category: "Linguagem", yearLearned: 2025, usageTime: "Em produção no Licits" },
+    { id: "23", name: "FastAPI", category: "Linguagem", yearLearned: 2025, usageTime: "Usado no Licits" },
+    { id: "24", name: "PostgreSQL & Supabase", category: "Linguagem", yearLearned: 2025, usageTime: "Usado no Licits" },
     { id: "25", name: "Firebase", category: "Linguagem", yearLearned: 2025, usageTime: "Usado no Dimax" },
     { id: "26", name: "Docker & GitHub Actions", category: "Linguagem", yearLearned: 2025, usageTime: "Deploy e CI do Licits e Dimax" },
     { id: "27", name: "Testes (Pytest, Vitest, Playwright)", category: "Linguagem", yearLearned: 2025, usageTime: "Cerca de 4.000 testes no Licits e Dimax" },

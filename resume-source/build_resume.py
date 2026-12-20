@@ -75,7 +75,9 @@ def build_pdf(d, path):
     if d.get("featured"):
         section(d["h"]["feat"])
         for f in d["featured"]:
-            out.append(Paragraph(f"<b>{f['name']}</b> <font color='#555555'>· {f['role']}</font>", st["row"]))
+            # Nome e papel à esquerda, período (quando houver) à direita, como na experiência
+            head_p = Paragraph(f"<b>{f['name']}</b> <font color='#555555'>· {f['role']}</font>", st["row"])
+            out.append(table([[head_p, Paragraph(f.get("dates", ""), st["rowr"])]], [W-38*mm, 38*mm], 1.5))
             for b in f["bullets"]: out.append(Paragraph(f"• {b}", bullet))
             out.append(Spacer(1, 2))
     section(d["h"]["exp"])
@@ -130,7 +132,7 @@ def build_docx(d, path):
     if d.get("featured"):
         head(d["h"]["feat"])
         for f in d["featured"]:
-            rich(f["name"], f" · {f['role']}")
+            rich(f["name"], f" · {f['role']}" + (f" | {f['dates']}" if f.get("dates") else ""))
             for b in f["bullets"]: para("• " + b)
     head(d["h"]["exp"])
     for role, co, city, dates, desc in d["exp"]:

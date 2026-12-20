@@ -12,7 +12,7 @@
    "file": "Currículo-pt-Lucas Muniz.pdf",
    "title": "Desenvolvedor de Software Full Stack | Engenharia de IA e de Prompt",
    "loc": "Alagoas, Brasil",
-   "summary": "Desenvolvedor de Software full stack, criador de dois produtos SaaS (Licits, em produção, e Dimax), com foco em engenharia de IA e engenharia de prompt: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals e controle de custo. Experiência em arquitetura de software (camadas, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python e serverless, PostgreSQL/Supabase e Firebase, com base em ciência de dados com Python.",
+   "summary": "Desenvolvedor de Software full stack, criador de dois produtos SaaS em pré-lançamento e já em uso real (Licits e Dimax), com foco em engenharia de IA e engenharia de prompt: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals e controle de custo. Experiência em arquitetura de software (camadas, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python e serverless, PostgreSQL/Supabase e Firebase, com base em ciência de dados com Python.",
    "h": {
     "skills": "Habilidades",
     "exp": "Experiência",
@@ -201,23 +201,25 @@
    "featured": [
     {
      "name": "Licits — SaaS B2B de monitoramento de licitações públicas",
-     "role": "Fundador e desenvolvedor full stack · em produção",
+     "role": "Fundador e desenvolvedor full stack · pré-lançamento, em uso real",
      "bullets": [
-      "Plataforma de ponta a ponta que coleta contratações do PNCP e avisa as empresas fornecedoras das oportunidades que batem com seus alertas, com funil de acompanhamento, dossiê em PDF e resumo diário por e-mail.",
+      "Plataforma de ponta a ponta que coleta contratações do PNCP e avisa as empresas fornecedoras das oportunidades que batem com seus alertas, com funil de acompanhamento, dossiê em PDF e resumo diário por e-mail; já usada para encontrar oportunidades para a minha empresa.",
       "API em FastAPI assíncrono (SQLAlchemy 2.0, PostgreSQL/Supabase) em camadas Router → Service → Repository, com pipeline de ingestão resiliente (rate limit, retry com backoff) e jobs agendados com pg_cron.",
       "Análise de editais com LLMs (Claude, Gemini e Maritaca): fallback entre provedores, teto de custo, checagem contra o texto original (grounding), defesa contra prompt injection e avaliação offline de modelos (evals).",
       "Cerca de 1.200 testes de backend com cobertura mínima de 80%, CI com gates de segurança, acessibilidade WCAG 2.2 AA (Playwright + axe) e deploy na Vercel e no Render via Docker."
-     ]
+     ],
+     "dates": "03/2026 – Atual"
     },
     {
      "name": "Dimax — Gestão financeira pessoal e compartilhada (PWA)",
-     "role": "Fundador e desenvolvedor full stack",
+     "role": "Fundador e desenvolvedor full stack · pré-lançamento, em uso real",
      "bullets": [
-      "PWA em React + TypeScript com Firebase (Firestore em tempo real) e APIs serverless na Vercel, em workspaces compartilhados (multi-tenant) com isolamento de dados testado no emulador.",
+      "PWA em React + TypeScript com Firebase (Firestore em tempo real) e APIs serverless na Vercel, em workspaces compartilhados (multi-tenant) com isolamento de dados testado no emulador; já em uso nas minhas finanças e de membros convidados.",
       "Open Finance (Pluggy) por webhooks idempotentes, com classificação de transações, detecção de duplicados e conciliação de faturas e transferências.",
       "Cobrança recorrente (AbacatePay), feature gating por plano no servidor, notificações Web Push e assistente com Gemini e tool calling.",
       "LGPD: exclusão de conta, anonimização e revogação de consentimento com testes de integração; cerca de 2.800 testes em Vitest, CI com gitleaks e npm audit, decisões registradas em ADRs."
-     ]
+     ],
+     "dates": "11/2025 – Atual"
     }
    ]
   },
@@ -225,7 +227,7 @@
    "file": "Currículo-en-Lucas Muniz.pdf",
    "title": "Full-Stack Software Developer | AI & Prompt Engineering",
    "loc": "Alagoas, Brazil",
-   "summary": "Full-stack Software Developer who built two SaaS products (Licits, in production, and Dimax), focused on AI engineering and prompt engineering: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals and cost control. Experience in software architecture (layered, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python and serverless, PostgreSQL/Supabase and Firebase, with a background in data science with Python.",
+   "summary": "Full-stack Software Developer who built two pre-launch SaaS products already in real use (Licits and Dimax), focused on AI engineering and prompt engineering: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals and cost control. Experience in software architecture (layered, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python and serverless, PostgreSQL/Supabase and Firebase, with a background in data science with Python.",
    "h": {
     "skills": "Skills",
     "exp": "Experience",
@@ -414,23 +416,25 @@
    "featured": [
     {
      "name": "Licits — B2B SaaS for public procurement monitoring",
-     "role": "Founder & Full-Stack Developer · in production",
+     "role": "Founder & Full-Stack Developer · pre-launch, in real use",
      "bullets": [
-      "Built end-to-end a platform that ingests Brazil's national public procurement portal (PNCP) and alerts suppliers to matching bids, with a bid pipeline, PDF dossiers and daily e-mail digests.",
+      "Built end-to-end a platform that ingests Brazil's national public procurement portal (PNCP) and alerts suppliers to matching bids, with a bid pipeline, PDF dossiers and daily e-mail digests; already used to find opportunities for my own company.",
       "Designed an async FastAPI backend (SQLAlchemy 2.0, PostgreSQL/Supabase) with a layered Router → Service → Repository architecture, a resilient ingestion pipeline (rate limiting, exponential backoff) and pg_cron scheduled jobs.",
       "Shipped LLM-powered tender analysis across Claude, Gemini and Maritaca, with provider fallback, cost ceilings, source grounding, prompt-injection defenses and offline model evals.",
       "About 1,200 backend tests with an 80% coverage floor, CI security gates, WCAG 2.2 AA accessibility tests (Playwright + axe) and Docker deploys on Render and Vercel."
-     ]
+     ],
+     "dates": "03/2026 – Present"
     },
     {
      "name": "Dimax — Personal & shared finance PWA",
-     "role": "Founder & Full-Stack Developer",
+     "role": "Founder & Full-Stack Developer · pre-launch, in real use",
      "bullets": [
-      "React + TypeScript PWA on Firebase (real-time Firestore) and Vercel serverless functions, with multi-tenant workspaces and emulator-tested security rules.",
+      "React + TypeScript PWA on Firebase (real-time Firestore) and Vercel serverless functions, with multi-tenant workspaces and emulator-tested security rules; already managing my finances and those of invited members.",
       "Open Finance (Pluggy) through idempotent webhooks, with transaction classification, duplicate detection and card-bill and transfer reconciliation.",
       "Recurring billing (AbacatePay), server-side plan gating, Web Push notifications and a Gemini assistant with tool calling.",
       "LGPD compliance with account deletion, anonymization and consent revocation covered by integration tests; about 2,800 Vitest tests, CI with gitleaks and npm audit, ADRs."
-     ]
+     ],
+     "dates": "11/2025 – Present"
     }
    ]
   }

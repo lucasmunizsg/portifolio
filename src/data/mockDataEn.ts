@@ -26,7 +26,7 @@ export const projectsDataEn: Project[] = [
         // Renomeado de "Oportunidade Certa" para "Licits" (nome próprio da marca), com tag de aviso "Working on it"
         title: "Licits",
         // Descrição e stack atualizadas a partir do levantamento do repositório (Habilidades-Licits-Dimax.md)
-        description: "B2B SaaS that monitors Brazil's public procurement portal (PNCP) and alerts suppliers to matching bids, with a bid pipeline, PDF dossiers and AI-powered tender analysis. (In production)",
+        description: "B2B SaaS that monitors Brazil's public procurement portal (PNCP) and alerts suppliers to matching bids, with a bid pipeline, PDF dossiers and AI-powered tender analysis. Since 03/2026; pre-launch, already in real use by my own company.",
         summary: "",
         warningTag: "Working on it",
         technologies: ["React", "TypeScript", "Tailwind", "FastAPI", "Python", "PostgreSQL", "Supabase", "Docker", "Claude", "Gemini", "Maritaca"],
@@ -39,7 +39,7 @@ export const projectsDataEn: Project[] = [
         // Projeto "Dimax" com tag de aviso "Working on it"
         title: "Dimax",
         // Descrição e stack atualizadas a partir do levantamento do repositório (Habilidades-Licits-Dimax.md)
-        description: "Personal and shared finance PWA (workspaces) with cards and bills, Open Finance, recurring billing and an AI assistant with tool calling.",
+        description: "Personal and shared finance PWA (workspaces) with cards and bills, Open Finance, recurring billing and an AI assistant with tool calling. Since 11/2025; pre-launch, already managing my finances and those of invited members.",
         summary: "",
         warningTag: "Working on it",
         technologies: ["React", "TypeScript", "Tailwind", "Firebase", "Vercel", "PWA", "Open Finance", "Gemini"],
@@ -244,8 +244,8 @@ export const skillsDataEn: Skill[] = [
     // Novos cards vindos do Licits e do Dimax. O tempo de uso cita o projeto, pois as datas ainda não foram levantadas;
     // yearLearned serve só para ordenar os cards
     { id: "22", name: "Software Architecture", category: "Language", yearLearned: 2025, usageTime: "Licits & Dimax (layered, multi-tenant, ADRs)" },
-    { id: "23", name: "FastAPI", category: "Language", yearLearned: 2025, usageTime: "In production at Licits" },
-    { id: "24", name: "PostgreSQL & Supabase", category: "Language", yearLearned: 2025, usageTime: "In production at Licits" },
+    { id: "23", name: "FastAPI", category: "Language", yearLearned: 2025, usageTime: "Used in Licits" },
+    { id: "24", name: "PostgreSQL & Supabase", category: "Language", yearLearned: 2025, usageTime: "Used in Licits" },
     { id: "25", name: "Firebase", category: "Language", yearLearned: 2025, usageTime: "Used in Dimax" },
     { id: "26", name: "Docker & GitHub Actions", category: "Language", yearLearned: 2025, usageTime: "Deploy & CI for Licits and Dimax" },
     { id: "27", name: "Testing (Pytest, Vitest, Playwright)", category: "Language", yearLearned: 2025, usageTime: "About 4,000 tests across Licits and Dimax" },

@@ -33,7 +33,24 @@ export const projectsData: Project[] = [
         technologies: ["React", "TypeScript", "Tailwind", "FastAPI", "Python", "PostgreSQL", "Supabase", "Docker", "Claude", "Gemini", "Maritaca"],
         repoUrl: LINKS.github,
         // Capa recortada (4:5) do print real do dashboard; demais prints em public/projects/licits/
-        imageUrl: "/projects/licits/capa.webp"
+        imageUrl: "/projects/licits/capa.webp",
+        // Prints reais (dados de exemplo) exibidos na galeria; o repositório é privado
+        gallery: [
+            { src: "/projects/licits/00-landing.webp", caption: "Página inicial" },
+            { src: "/projects/licits/02-dashboard.webp", caption: "Dashboard com as oportunidades do dia" },
+            { src: "/projects/licits/03-oportunidades.webp", caption: "Busca de oportunidades no PNCP" },
+            { src: "/projects/licits/04-detalhe-visao-geral.webp", caption: "Detalhe da licitação" },
+            { src: "/projects/licits/05-detalhe-itens.webp", caption: "Itens da licitação" },
+            { src: "/projects/licits/06-detalhe-analise-ia.webp", caption: "Análise do edital gerada por IA" },
+            { src: "/projects/licits/07-funil.webp", caption: "Funil de acompanhamento" },
+            { src: "/projects/licits/08-alertas.webp", caption: "Alertas por palavras-chave" },
+            { src: "/projects/licits/09-perfil-equipe.webp", caption: "Equipe da empresa e convites" },
+            { src: "/projects/licits/10-assinatura.webp", caption: "Planos e assinatura" },
+            { src: "/projects/licits/12-mobile-dashboard.webp", caption: "Dashboard no celular" },
+            { src: "/projects/licits/11-mobile-oportunidades.webp", caption: "Oportunidades no celular" },
+            { src: "/projects/licits/13-mobile-funil.webp", caption: "Funil no celular" },
+            { src: "/projects/licits/01-login.webp", caption: "Login" }
+        ],
     },
     {
         id: "3",
@@ -46,7 +63,21 @@ export const projectsData: Project[] = [
         technologies: ["React", "TypeScript", "Tailwind", "Firebase", "Vercel", "PWA", "Open Finance", "Gemini"],
         repoUrl: LINKS.github,
         // Capa recortada (4:5) do print real do dashboard; demais prints em public/projects/dimax/
-        imageUrl: "/projects/dimax/capa.webp"
+        imageUrl: "/projects/dimax/capa.webp",
+        // Prints reais (dados de exemplo) exibidos na galeria; o repositório é privado
+        gallery: [
+            { src: "/projects/dimax/01-dashboard.webp", caption: "Dashboard" },
+            { src: "/projects/dimax/02-analytics.webp", caption: "Análise de gastos e previsão" },
+            { src: "/projects/dimax/03-lancamentos.webp", caption: "Lançamentos" },
+            { src: "/projects/dimax/04-assinaturas.webp", caption: "Assinaturas e recorrências" },
+            { src: "/projects/dimax/05-cartoes.webp", caption: "Cartões e faturas" },
+            { src: "/projects/dimax/06-parcelamentos.webp", caption: "Parcelamentos" },
+            { src: "/projects/dimax/07-objetivos.webp", caption: "Objetivos" },
+            { src: "/projects/dimax/08-simulador.webp", caption: "Simulador de compras" },
+            { src: "/projects/dimax/09-lista-de-compras.webp", caption: "Lista de compras colaborativa em tempo real" },
+            { src: "/projects/dimax/10-planos.webp", caption: "Planos" },
+            { src: "/projects/dimax/00-login.webp", caption: "Login" }
+        ],
     },
     {
         id: "4",

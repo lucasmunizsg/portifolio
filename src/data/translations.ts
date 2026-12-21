@@ -37,7 +37,13 @@ export const translations = {
     projects: {
       subtitle: "Trabalhos Selecionados",
       title: ["PROJETOS", "EM", "DESTAQUE"],
-      fileLabel: "Arquivo"
+      fileLabel: "Arquivo",
+      // Textos da galeria de telas dos projetos (ProjectGallery)
+      galleryTitle: "Telas do projeto",
+      galleryClose: "Fechar galeria",
+      galleryPrev: "Tela anterior",
+      galleryNext: "Próxima tela",
+      galleryOpen: "Ver telas do projeto"
     },
     experience: {
       subtitle: "Histórico",
@@ -138,7 +144,13 @@ export const translations = {
     projects: {
       subtitle: "Selected Works",
       title: ["FEATURED", "PROJECTS"],
-      fileLabel: "File"
+      fileLabel: "File",
+      // Textos da galeria de telas dos projetos (ProjectGallery)
+      galleryTitle: "Project screens",
+      galleryClose: "Close gallery",
+      galleryPrev: "Previous screen",
+      galleryNext: "Next screen",
+      galleryOpen: "View project screens"
     },
     experience: {
       subtitle: "History",

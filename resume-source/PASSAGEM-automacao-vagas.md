@@ -39,6 +39,40 @@ Skill da conta: **`curriculo-adaptado-vaga`**. É acionada ao colar uma vaga e c
 - Quais sites de vagas ele mais usa (para a busca agendada)?
 - **Frente LinkedIn** (1 a 3 posts por dia sobre o que está aprendendo, notícias da área e impacto no setor): de onde vem o "o que estou aprendendo" (uma nota diária, commits, cursos)? Em que horário entregar os rascunhos? Ele revisa e publica, porque não há conector para postar.
 
+## Série de posts no LinkedIn: como o Dimax e o Licits foram construídos
+
+Ideia do Lucas: documentar a criação e as stacks dos dois projetos numa série de posts, com um cronograma de como cada um foi desenvolvido. O material também pode virar estudo de caso no portfólio (isso é tarefa da seção de currículo e portfólio).
+
+**Fontes:**
+- `resume-source/Habilidades-Licits-Dimax.md` (levantamento técnico).
+- Prints com dados de exemplo em `public/projects/dimax/` e `public/projects/licits/`.
+- Histórico dos repositórios privados, que precisa ser pedido ao Lucas. Ele roda o comando abaixo em cada repositório e salva o resultado como `resume-source/historico-dimax.txt` e `resume-source/historico-licits.txt`:
+
+  ```
+  git log --reverse --date=short --pretty="%ad | %s"
+  ```
+
+**Datas:** Dimax começou em 14/11/2025 e o Licits em 16/03/2026. Os dois estão em pré-lançamento e já têm uso real.
+
+**Esboço proposto** (cada tema rende de 2 a 4 posts: contexto, técnico e carrossel com prints):
+
+1. Dimax: o problema das finanças a dois e por que construir em vez de usar planilha.
+2. Stack do Dimax: React, Firebase e serverless na Vercel, e o limite de 12 funções do plano Hobby.
+3. Open Finance com webhooks idempotentes.
+4. LGPD na prática: exclusão de conta, anonimização e revogação de consentimento.
+5. Licits: a ideia nasceu da necessidade da própria empresa de achar licitações.
+6. Ingestão do PNCP: limite de requisições, retry com backoff e saneamento de dados públicos.
+7. IA nos editais: multi-provedor com fallback, grounding e defesa contra prompt injection.
+8. Evals e controle de custo de IA por plano.
+9. Cerca de 4.000 testes: TDD, cobertura mínima e CI com gates de segurança.
+10. Desenvolvimento com agentes de IA: Claude Code, subagentes e Spec-Driven Development.
+11. Lições aprendidas e o lançamento.
+
+**Pendências:**
+- Receber os históricos dos dois repositórios.
+- Definir a cadência (o plano original é de 1 a 3 posts por dia) e o horário de entrega dos rascunhos.
+- O Lucas revisa e publica: não há conector para postar no LinkedIn.
+
 ## Dados confirmados (resumo)
 
 - **Contato:** e-mail `lucas.journey.dev.br@gmail.com`; LinkedIn `linkedin.com/in/lucas-munizsg`; site `journey.dev.br`.

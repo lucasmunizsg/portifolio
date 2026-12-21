@@ -31,8 +31,8 @@ export const projectsDataEn: Project[] = [
         warningTag: "Working on it",
         technologies: ["React", "TypeScript", "Tailwind", "FastAPI", "Python", "PostgreSQL", "Supabase", "Docker", "Claude", "Gemini", "Maritaca"],
         repoUrl: LINKS.github,
-        // Mantém o arquivo de capa existente em public/
-        imageUrl: "/Oportunidade Certa.png"
+        // Capa recortada (4:5) do print real do dashboard; demais prints em public/projects/licits/
+        imageUrl: "/projects/licits/capa.webp"
     },
     {
         id: "3",
@@ -44,7 +44,8 @@ export const projectsDataEn: Project[] = [
         warningTag: "Working on it",
         technologies: ["React", "TypeScript", "Tailwind", "Firebase", "Vercel", "PWA", "Open Finance", "Gemini"],
         repoUrl: LINKS.github,
-        imageUrl: "/Dimax.png"
+        // Capa recortada (4:5) do print real do dashboard; demais prints em public/projects/dimax/
+        imageUrl: "/projects/dimax/capa.webp"
     },
     {
         id: "4",

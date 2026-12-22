@@ -18,6 +18,8 @@ export interface Project {
     repoUrl: string;
     liveUrl?: string;
     imageUrl?: string;
+    // Prints do projeto exibidos na galeria em tela cheia (substitui o link do repositório quando ele é privado)
+    gallery?: { src: string; caption: string }[];
 }
 
 export interface Experience {

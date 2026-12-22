@@ -26,24 +26,58 @@ export const projectsData: Project[] = [
         id: "2",
         // Renomeado de "Oportunidade Certa" para "Licits", com tag de aviso "Trabalhando nisso"
         title: "Licits",
-        description: "Sistema para gerenciamento de licitações entre empresas e órgãos públicos, centralizando as informações para os licitantes acompanharem suas licitações ativas. (Em produção)",
+        // Descrição e stack atualizadas a partir do levantamento do repositório (Habilidades-Licits-Dimax.md)
+        description: "SaaS B2B que monitora as contratações do PNCP e avisa as empresas fornecedoras das oportunidades que batem com seus alertas, com funil de acompanhamento, dossiê em PDF e análise de editais com IA. Desde 03/2026; pré-lançamento, já em uso real pela minha empresa.",
         summary: "",
         warningTag: "Trabalhando nisso",
-        technologies: ["TypeScript", "Tailwind", "PostgreSQL", "Firebase", "Gemini API"],
+        technologies: ["React", "TypeScript", "Tailwind", "FastAPI", "Python", "PostgreSQL", "Supabase", "Docker", "Claude", "Gemini", "Maritaca"],
         repoUrl: LINKS.github,
-        // Mantém o arquivo de capa existente em public/
-        imageUrl: "/Oportunidade Certa.png"
+        // Capa recortada (4:5) do print real do dashboard; demais prints em public/projects/licits/
+        imageUrl: "/projects/licits/capa.webp",
+        // Prints reais (dados de exemplo) exibidos na galeria; o repositório é privado
+        gallery: [
+            { src: "/projects/licits/00-landing.webp", caption: "Página inicial" },
+            { src: "/projects/licits/02-dashboard.webp", caption: "Dashboard com as oportunidades do dia" },
+            { src: "/projects/licits/03-oportunidades.webp", caption: "Busca de oportunidades no PNCP" },
+            { src: "/projects/licits/04-detalhe-visao-geral.webp", caption: "Detalhe da licitação" },
+            { src: "/projects/licits/05-detalhe-itens.webp", caption: "Itens da licitação" },
+            { src: "/projects/licits/06-detalhe-analise-ia.webp", caption: "Análise do edital gerada por IA" },
+            { src: "/projects/licits/07-funil.webp", caption: "Funil de acompanhamento" },
+            { src: "/projects/licits/08-alertas.webp", caption: "Alertas por palavras-chave" },
+            { src: "/projects/licits/09-perfil-equipe.webp", caption: "Equipe da empresa e convites" },
+            { src: "/projects/licits/10-assinatura.webp", caption: "Planos e assinatura" },
+            { src: "/projects/licits/12-mobile-dashboard.webp", caption: "Dashboard no celular" },
+            { src: "/projects/licits/11-mobile-oportunidades.webp", caption: "Oportunidades no celular" },
+            { src: "/projects/licits/13-mobile-funil.webp", caption: "Funil no celular" },
+            { src: "/projects/licits/01-login.webp", caption: "Login" }
+        ],
     },
     {
         id: "3",
         // Projeto "Dimax" com tag de aviso "Trabalhando nisso"
         title: "Dimax",
-        description: "Gestão financeira pessoal com metas, assistente de IA e workspaces, com disponibilidade geral futura. (Em produção)",
+        // Descrição e stack atualizadas a partir do levantamento do repositório (Habilidades-Licits-Dimax.md)
+        description: "PWA de finanças pessoais e compartilhadas (workspaces) com cartões e faturas, Open Finance, cobrança recorrente e assistente de IA com tool calling. Desde 11/2025; pré-lançamento, já em uso real nas minhas finanças e de membros convidados.",
         summary: "",
         warningTag: "Trabalhando nisso",
-        technologies: ["TypeScript", "Tailwind", "PostgreSQL", "Firebase", "Claude", "Gemini API"],
+        technologies: ["React", "TypeScript", "Tailwind", "Firebase", "Vercel", "PWA", "Open Finance", "Gemini"],
         repoUrl: LINKS.github,
-        imageUrl: "/Dimax.png"
+        // Capa recortada (4:5) do print real do dashboard; demais prints em public/projects/dimax/
+        imageUrl: "/projects/dimax/capa.webp",
+        // Prints reais (dados de exemplo) exibidos na galeria; o repositório é privado
+        gallery: [
+            { src: "/projects/dimax/01-dashboard.webp", caption: "Dashboard" },
+            { src: "/projects/dimax/02-analytics.webp", caption: "Análise de gastos e previsão" },
+            { src: "/projects/dimax/03-lancamentos.webp", caption: "Lançamentos" },
+            { src: "/projects/dimax/04-assinaturas.webp", caption: "Assinaturas e recorrências" },
+            { src: "/projects/dimax/05-cartoes.webp", caption: "Cartões e faturas" },
+            { src: "/projects/dimax/06-parcelamentos.webp", caption: "Parcelamentos" },
+            { src: "/projects/dimax/07-objetivos.webp", caption: "Objetivos" },
+            { src: "/projects/dimax/08-simulador.webp", caption: "Simulador de compras" },
+            { src: "/projects/dimax/09-lista-de-compras.webp", caption: "Lista de compras colaborativa em tempo real" },
+            { src: "/projects/dimax/10-planos.webp", caption: "Planos" },
+            { src: "/projects/dimax/00-login.webp", caption: "Login" }
+        ],
     },
     {
         id: "4",
@@ -237,9 +271,19 @@ export const skillsData: Skill[] = [
     { id: "18", name: "Power BI", category: "Estudo", yearLearned: 2023, usageTime: "+ de 2 anos de aprendizado" },
     { id: "19", name: "Inglês", category: "Estudo", yearLearned: 2025, usageTime: "+ de 2 anos de aprendizado" },
     // Palavra-chave de IA (OpenAI, Gemini, Claude): já usada nos projetos e relevante para triagem de recrutadores/ATS
-    { id: "20", name: "Integração de IA (OpenAI, Gemini, Claude)", category: "Linguagem", yearLearned: 2023, usageTime: "+ de 2 anos de uso" },
+    // Renomeado para o termo buscado por recrutadores: "Engenharia de IA e de Prompt"
+    { id: "20", name: "Engenharia de IA e de Prompt (Claude, Gemini, OpenAI)", category: "Linguagem", yearLearned: 2023, usageTime: "+ de 2 anos de uso" },
     // Novo card adicionado à seção de Estudo
-    { id: "21", name: "Automação com IA", category: "Estudo", yearLearned: 2025, usageTime: "+ de 2 anos de aprendizado" }
+    { id: "21", name: "Automação com IA", category: "Estudo", yearLearned: 2025, usageTime: "+ de 2 anos de aprendizado" },
+    // Novos cards vindos do Licits e do Dimax. O tempo de uso cita o projeto, pois as datas ainda não foram levantadas;
+    // yearLearned serve só para ordenar os cards
+    { id: "22", name: "Arquitetura de Software", category: "Linguagem", yearLearned: 2025, usageTime: "Licits e Dimax (camadas, multi-tenant, ADRs)" },
+    { id: "23", name: "FastAPI", category: "Linguagem", yearLearned: 2025, usageTime: "Usado no Licits" },
+    { id: "24", name: "PostgreSQL & Supabase", category: "Linguagem", yearLearned: 2025, usageTime: "Usado no Licits" },
+    { id: "25", name: "Firebase", category: "Linguagem", yearLearned: 2025, usageTime: "Usado no Dimax" },
+    { id: "26", name: "Docker & GitHub Actions", category: "Linguagem", yearLearned: 2025, usageTime: "Deploy e CI do Licits e Dimax" },
+    { id: "27", name: "Testes (Pytest, Vitest, Playwright)", category: "Linguagem", yearLearned: 2025, usageTime: "Cerca de 4.000 testes no Licits e Dimax" },
+    { id: "28", name: "Ciência de Dados com Python", category: "Estudo", yearLearned: 2023, usageTime: "Bootcamp DIO e prêmio Santander" }
 ];
 
 

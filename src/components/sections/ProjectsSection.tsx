@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { motion, Variants } from 'framer-motion';
 import { Project } from '../../types';
 import { useLanguage } from '../../context/LanguageContext';
+import ProjectGallery from './ProjectGallery';
 
 const wordVariantsRedSingleBlink: Variants = {
     hidden: { 
@@ -38,6 +39,8 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
     const { t } = useLanguage();
     const [activeId, setActiveId] = useState<string | null>(null);
     const [isPaused, setIsPaused] = useState(false);
+    // Projeto cuja galeria de telas está aberta (null = fechada)
+    const [galleryProject, setGalleryProject] = useState<Project | null>(null);
 
     const handleCardClick = (e: React.MouseEvent, project: Project) => {
         if (activeId !== project.id) {
@@ -45,6 +48,9 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
             e.stopPropagation();
             setActiveId(project.id);
             setIsPaused(true);
+        } else if (project.gallery && project.gallery.length > 0) {
+            // Projetos com prints (repositório privado) abrem a galeria em vez do GitHub, que daria 404
+            setGalleryProject(project);
         } else {
             // Se já estiver ativo, abre os detalhes em uma nova aba
             window.open(project.repoUrl, '_blank', 'noopener,noreferrer');
@@ -64,7 +70,8 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
     useEffect(() => {
         const handleClickOutside = (event: MouseEvent | TouchEvent) => {
             const target = event.target as HTMLElement;
-            if (!target.closest('.project-card')) {
+            // Cliques dentro da galeria não contam como "clique fora" (mantém o carrossel pausado)
+            if (!target.closest('.project-card') && !target.closest('[data-gallery]')) {
                 setActiveId(null);
                 setIsPaused(false);
             }
@@ -186,7 +193,13 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
                         ? 'opacity-100 border-red-400 shadow-[0_0_15px_rgba(239,68,68,0.6)] rotate-45' 
                         : 'opacity-0 border-white/10 group-hover:opacity-100 group-hover:rotate-45'
                 }`}>
-                    <span className={`material-symbols-outlined text-xl transition-colors ${isActive ? 'text-red-400' : 'text-white'}`}>arrow_outward</span>
+                    {/* Ícone de galeria nos projetos com prints; seta para os que abrem o repositório */}
+                    <span
+                        className={`material-symbols-outlined text-xl transition-colors ${isActive ? 'text-red-400' : 'text-white'} ${project.gallery?.length ? '-rotate-45' : ''}`}
+                        aria-label={project.gallery?.length ? (t('projects.galleryOpen') as string) : undefined}
+                    >
+                        {project.gallery?.length ? 'photo_library' : 'arrow_outward'}
+                    </span>
                 </div>
             </div>
         );
@@ -250,6 +263,11 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
                     </div>
                 </div>
             </div>
+
+            {/* Galeria em tela cheia (renderizada via portal no body) */}
+            {galleryProject && (
+                <ProjectGallery project={galleryProject} onClose={() => setGalleryProject(null)} />
+            )}
         </section>
     );
 };

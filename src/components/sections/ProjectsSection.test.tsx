@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, fireEvent } from '@testing-library/react';
 import { describe, it, expect, beforeAll, vi } from 'vitest';
 import ProjectsSection from './ProjectsSection';
 import { Project } from '../../types';
@@ -60,6 +60,40 @@ describe('ProjectsSection', () => {
             </LanguageProvider>
         );
         expect(screen.getAllByText('Trabalhando nisso')[0]).toBeInTheDocument();
+    });
+
+    it('opens the screens gallery instead of the repository for projects with prints', () => {
+        // Projetos com repositório privado (Licits, Dimax) mostram a galeria no segundo clique
+        const openSpy = vi.spyOn(window, 'open').mockImplementation(() => null);
+        const withGallery: Project[] = [{
+            id: "3",
+            title: "Galeria Teste",
+            description: "Projeto com prints",
+            technologies: ["React"],
+            repoUrl: "http://github.com/privado",
+            gallery: [
+                { src: "/projects/teste/01.webp", caption: "Primeira tela" },
+                { src: "/projects/teste/02.webp", caption: "Segunda tela" }
+            ]
+        }];
+        render(
+            <LanguageProvider>
+                <ProjectsSection projects={withGallery} />
+            </LanguageProvider>
+        );
+        const card = screen.getAllByText('Galeria Teste')[0].closest('.project-card') as HTMLElement;
+        fireEvent.click(card); // 1º clique: ativa o card
+        fireEvent.click(card); // 2º clique: abre a galeria
+        expect(openSpy).not.toHaveBeenCalled();
+        expect(screen.getByRole('dialog')).toBeInTheDocument();
+        expect(screen.getAllByText('Primeira tela')[0]).toBeInTheDocument();
+        // Seta para a direita avança para a próxima tela; Esc fecha
+        fireEvent.keyDown(window, { key: 'ArrowRight' });
+        // O contador muda na hora; a imagem troca após a animação de saída
+        expect(screen.getByText('2 / 2')).toBeInTheDocument();
+        fireEvent.keyDown(window, { key: 'Escape' });
+        expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+        openSpy.mockRestore();
     });
 
     it('renders project technologies', () => {

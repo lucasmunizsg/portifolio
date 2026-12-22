@@ -1,6 +1,6 @@
 {
-  "name": "Lucas Muniz | Portifolio",
-  "short_name": "Lucas Muniz | Portifolio",
+  "name": "Lucas Muniz",
+  "short_name": "Journey",
   "icons": [
     {
       "src": "/favicon/web-app-manifest-192x192.png",
@@ -15,7 +15,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#000000",
-  "background_color": "#000000",
+  "theme_color": "#485a1e",
+  "background_color": "#485a1e",
   "display": "standalone"
 }

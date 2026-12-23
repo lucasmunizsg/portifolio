@@ -119,6 +119,35 @@ describe('ProjectsSection', () => {
         openSpy.mockRestore();
     });
 
+    it('opens the Tigest interactive demo and runs the CNPJ lookup', async () => {
+        // A demo simula o sistema com dados fictícios, sem abrir links externos
+        const openSpy = vi.spyOn(window, 'open').mockImplementation(() => null);
+        const withDemo: Project[] = [{
+            id: "5",
+            title: "Demo Teste",
+            description: "Projeto com demo",
+            technologies: ["Next.js"],
+            repoUrl: "http://github.com/repo",
+            liveUrl: "https://produto.exemplo/",
+            demo: "tigest"
+        }];
+        render(
+            <LanguageProvider>
+                <ProjectsSection projects={withDemo} />
+            </LanguageProvider>
+        );
+        const card = screen.getAllByText('Demo Teste')[0].closest('.project-card') as HTMLElement;
+        fireEvent.click(card);
+        fireEvent.click(card);
+        expect(openSpy).not.toHaveBeenCalled();
+        expect(screen.getByRole('dialog')).toBeInTheDocument();
+        fireEvent.click(screen.getByRole('button', { name: 'Buscar CNPJ' }));
+        expect(await screen.findByDisplayValue('Clínica Exemplo Ltda')).toBeInTheDocument();
+        fireEvent.keyDown(window, { key: 'Escape' });
+        expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+        openSpy.mockRestore();
+    });
+
     it('renders project technologies', () => {
         render(
             <LanguageProvider>

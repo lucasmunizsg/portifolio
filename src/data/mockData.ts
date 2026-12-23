@@ -89,6 +89,8 @@ export const projectsData: Project[] = [
         repoUrl: LINKS.github,
         // Produto no ar: o 2º clique no card abre o site em vez do perfil do GitHub
         liveUrl: "https://tigest.vercel.app/",
+        // 2º clique abre a demo interativa (TigestDemo); o link do sistema fica dentro dela
+        demo: "tigest",
         imageUrl: "/progress.jpg"
     },
     {

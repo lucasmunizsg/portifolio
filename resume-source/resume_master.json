@@ -12,7 +12,7 @@
    "file": "Currículo-pt-Lucas Muniz.pdf",
    "title": "Desenvolvedor de Software Full Stack | Engenharia de IA e de Prompt",
    "loc": "Alagoas, Brasil",
-   "summary": "Desenvolvedor de Software full stack, criador de dois produtos SaaS em pré-lançamento e já em uso real (Licits e Dimax), com foco em engenharia de IA e engenharia de prompt: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals e controle de custo. Experiência em arquitetura de software (camadas, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python e serverless, PostgreSQL/Supabase e Firebase, com base em ciência de dados com Python.",
+   "summary": "Desenvolvedor de Software full stack, criador de três produtos SaaS (Licits e Dimax, em pré-lançamento e já em uso real, e Tigest), com foco em engenharia de IA e engenharia de prompt: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals e controle de custo. Experiência em arquitetura de software (camadas, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python e serverless, PostgreSQL/Supabase e Firebase, com base em ciência de dados com Python.",
    "h": {
     "skills": "Habilidades",
     "exp": "Experiência",
@@ -28,11 +28,11 @@
     ],
     [
      "Front-end",
-     "React.js, Angular, Vite, Tailwind CSS, shadcn/ui, Radix UI, TanStack Query, React Hook Form, Zod, Redux, Framer Motion, PWA, Service Workers, Web Push, design system"
+     "React.js, Angular, Vite, Tailwind CSS, shadcn/ui, Radix UI, TanStack Query, React Hook Form, Zod, Redux, Framer Motion, PWA, Service Workers, Web Push, design system, Next.js (App Router)"
     ],
     [
      "Back-end",
-     "FastAPI, SQLAlchemy (async), Pydantic, Node.js serverless, APIs REST, webhooks, jobs agendados, rate limiting, geração de PDF"
+     "FastAPI, SQLAlchemy (async), Pydantic, Node.js serverless, APIs REST, webhooks, jobs agendados, rate limiting, geração de PDF, NextAuth, Next.js Route Handlers"
     ],
     [
      "Engenharia de IA e de Prompt",
@@ -40,7 +40,7 @@
     ],
     [
      "Dados",
-     "PostgreSQL, Supabase (Auth, RLS, pg_cron, Vault), Firebase (Firestore, Security Rules), MySQL, NoSQL, modelagem multi-tenant, pipelines de ingestão de dados, ciência de dados com Python, Power BI, Excel Avançado, introdução a Machine Learning"
+     "PostgreSQL, Supabase (Auth, RLS, pg_cron, Vault), Firebase (Firestore, Security Rules), MySQL, NoSQL, modelagem multi-tenant, pipelines de ingestão de dados, ciência de dados com Python, Power BI, Excel Avançado, introdução a Machine Learning, Prisma ORM, Neon, migrações em produção (expandir/contrair)"
     ],
     [
      "Arquitetura e processo",
@@ -52,7 +52,7 @@
     ],
     [
      "Cloud, DevOps e segurança",
-     "Vercel, Render, Docker, Docker Compose, GitHub Actions, Git/GitHub, Sentry, LGPD, OWASP, JWT, gitleaks, CSP/HSTS"
+     "Vercel, Render, Docker, Docker Compose, GitHub Actions, Git/GitHub, Sentry, LGPD, OWASP, JWT, gitleaks, CSP/HSTS, OWASP Top 10, criptografia AES-256-GCM"
     ],
     [
      "Integrações",
@@ -220,6 +220,17 @@
       "LGPD: exclusão de conta, anonimização e revogação de consentimento com testes de integração; cerca de 2.800 testes em Vitest, CI com gitleaks e npm audit, decisões registradas em ADRs."
      ],
      "dates": "11/2025 – Atual"
+    },
+    {
+     "name": "Tigest — Gestão e documentação para prestadores de serviços de TI",
+     "role": "Criador e desenvolvedor full stack",
+     "dates": "09/2026 – Atual",
+     "bullets": [
+      "Sistema multiempresa (Next.js 15, React 19, TypeScript, PostgreSQL/Neon, Prisma) com clientes, máquinas, ordens de serviço, orçamentos, patrimônio e locação, e documentos técnicos (DFD, ETP, laudo) com impressão A4/PDF e assinatura do cliente por link.",
+      "Diagnóstico automatizado: importa a coleta de um agente para Windows, classifica a máquina por regras e gera rascunho de laudo e orçamento para o técnico revisar.",
+      "Segurança orientada pelo OWASP Top 10: bloqueio de login, revogação imediata de sessão, proteção contra IDOR e mass assignment, rate limiting entre instâncias serverless, CSP/HSTS e criptografia AES-256-GCM.",
+      "718 testes (Vitest), 23 migrações com estratégia expandir/contrair, CI com lint, testes e build em cada pull request, deploy na Vercel."
+     ]
     }
    ]
   },
@@ -227,7 +238,7 @@
    "file": "Currículo-en-Lucas Muniz.pdf",
    "title": "Full-Stack Software Developer | AI & Prompt Engineering",
    "loc": "Alagoas, Brazil",
-   "summary": "Full-stack Software Developer who built two pre-launch SaaS products already in real use (Licits and Dimax), focused on AI engineering and prompt engineering: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals and cost control. Experience in software architecture (layered, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python and serverless, PostgreSQL/Supabase and Firebase, with a background in data science with Python.",
+   "summary": "Full-stack Software Developer who built three SaaS products (Licits and Dimax, pre-launch and already in real use, and Tigest), focused on AI engineering and prompt engineering: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals and cost control. Experience in software architecture (layered, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python and serverless, PostgreSQL/Supabase and Firebase, with a background in data science with Python.",
    "h": {
     "skills": "Skills",
     "exp": "Experience",
@@ -243,11 +254,11 @@
     ],
     [
      "Front-end",
-     "React.js, Angular, Vite, Tailwind CSS, shadcn/ui, Radix UI, TanStack Query, React Hook Form, Zod, Redux, Framer Motion, PWA, Service Workers, Web Push, design system"
+     "React.js, Angular, Vite, Tailwind CSS, shadcn/ui, Radix UI, TanStack Query, React Hook Form, Zod, Redux, Framer Motion, PWA, Service Workers, Web Push, design system, Next.js (App Router)"
     ],
     [
      "Back-end",
-     "FastAPI, SQLAlchemy (async), Pydantic, Node.js serverless, REST APIs, webhooks, scheduled jobs, rate limiting, PDF generation"
+     "FastAPI, SQLAlchemy (async), Pydantic, Node.js serverless, REST APIs, webhooks, scheduled jobs, rate limiting, PDF generation, NextAuth, Next.js Route Handlers"
     ],
     [
      "AI & Prompt Engineering",
@@ -255,7 +266,7 @@
     ],
     [
      "Data",
-     "PostgreSQL, Supabase (Auth, RLS, pg_cron, Vault), Firebase (Firestore, Security Rules), MySQL, NoSQL, multi-tenant data modeling, data ingestion pipelines, data science with Python, Power BI, Advanced Excel, intro to Machine Learning"
+     "PostgreSQL, Supabase (Auth, RLS, pg_cron, Vault), Firebase (Firestore, Security Rules), MySQL, NoSQL, multi-tenant data modeling, data ingestion pipelines, data science with Python, Power BI, Advanced Excel, intro to Machine Learning, Prisma ORM, Neon, zero-downtime migrations (expand/contract)"
     ],
     [
      "Architecture & process",
@@ -267,7 +278,7 @@
     ],
     [
      "Cloud, DevOps & security",
-     "Vercel, Render, Docker, Docker Compose, GitHub Actions, Git/GitHub, Sentry, LGPD (Brazilian GDPR), OWASP, JWT, gitleaks, CSP/HSTS"
+     "Vercel, Render, Docker, Docker Compose, GitHub Actions, Git/GitHub, Sentry, LGPD (Brazilian GDPR), OWASP, JWT, gitleaks, CSP/HSTS, OWASP Top 10, AES-256-GCM encryption"
     ],
     [
      "Integrations",
@@ -435,6 +446,17 @@
       "LGPD compliance with account deletion, anonymization and consent revocation covered by integration tests; about 2,800 Vitest tests, CI with gitleaks and npm audit, ADRs."
      ],
      "dates": "11/2025 – Present"
+    },
+    {
+     "name": "Tigest — Management and documentation for IT service providers",
+     "role": "Creator & Full-Stack Developer",
+     "dates": "09/2026 – Present",
+     "bullets": [
+      "Multi-tenant system (Next.js 15, React 19, TypeScript, PostgreSQL/Neon, Prisma) covering clients, machines, work orders, quotes, asset rental and technical documents (DFD, ETP, reports) with A4/PDF printing and client e-signature by link.",
+      "Automated diagnostics: imports data from a Windows collector agent, classifies each machine by rules and drafts a technical report and quote for the technician to review.",
+      "OWASP Top 10-driven security: login lockout, instant session revocation, IDOR and mass-assignment protection, rate limiting across serverless instances, CSP/HSTS and AES-256-GCM encryption.",
+      "718 tests (Vitest), 23 migrations using expand/contract, CI running lint, tests and build on every pull request, deployed on Vercel."
+     ]
     }
    ]
   }

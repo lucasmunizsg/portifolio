@@ -223,7 +223,7 @@
     },
     {
      "name": "Tigest — Gestão e documentação para prestadores de serviços de TI",
-     "role": "Criador e desenvolvedor full stack · no ar, em uso",
+     "role": "Criador e desenvolvedor full stack · no ar em tigest.vercel.app",
      "dates": "09/2026 – Atual",
      "bullets": [
       "Sistema multiempresa (Next.js 15, React 19, TypeScript, PostgreSQL/Neon, Prisma) com clientes, máquinas, ordens de serviço, orçamentos, patrimônio e locação, e documentos técnicos (DFD, ETP, laudo) com impressão A4/PDF e assinatura do cliente por link.",
@@ -449,7 +449,7 @@
     },
     {
      "name": "Tigest — Management and documentation for IT service providers",
-     "role": "Creator & Full-Stack Developer · live, in use",
+     "role": "Creator & Full-Stack Developer · live at tigest.vercel.app",
      "dates": "09/2026 – Present",
      "bullets": [
       "Multi-tenant system (Next.js 15, React 19, TypeScript, PostgreSQL/Neon, Prisma) covering clients, machines, work orders, quotes, asset rental and technical documents (DFD, ETP, reports) with A4/PDF printing and client e-signature by link.",

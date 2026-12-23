@@ -96,6 +96,29 @@ describe('ProjectsSection', () => {
         openSpy.mockRestore();
     });
 
+    it('opens the live product instead of the repository when liveUrl is set', () => {
+        // Projetos no ar (ex: Tigest) levam o visitante ao produto no 2º clique
+        const openSpy = vi.spyOn(window, 'open').mockImplementation(() => null);
+        const live: Project[] = [{
+            id: "4",
+            title: "Produto No Ar",
+            description: "Projeto publicado",
+            technologies: ["Next.js"],
+            repoUrl: "http://github.com/repo",
+            liveUrl: "https://produto.exemplo/"
+        }];
+        render(
+            <LanguageProvider>
+                <ProjectsSection projects={live} />
+            </LanguageProvider>
+        );
+        const card = screen.getAllByText('Produto No Ar')[0].closest('.project-card') as HTMLElement;
+        fireEvent.click(card);
+        fireEvent.click(card);
+        expect(openSpy).toHaveBeenCalledWith("https://produto.exemplo/", '_blank', 'noopener,noreferrer');
+        openSpy.mockRestore();
+    });
+
     it('renders project technologies', () => {
         render(
             <LanguageProvider>

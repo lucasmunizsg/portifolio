@@ -51,6 +51,9 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
         } else if (project.gallery && project.gallery.length > 0) {
             // Projetos com prints (repositório privado) abrem a galeria em vez do GitHub, que daria 404
             setGalleryProject(project);
+        } else if (project.liveUrl) {
+            // Projetos no ar (ex: Tigest) abrem o produto em vez do repositório
+            window.open(project.liveUrl, '_blank', 'noopener,noreferrer');
         } else {
             // Se já estiver ativo, abre os detalhes em uma nova aba
             window.open(project.repoUrl, '_blank', 'noopener,noreferrer');

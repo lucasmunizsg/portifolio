@@ -87,6 +87,8 @@ export const projectsData: Project[] = [
         summary: "",
         technologies: ["Next.js", "React", "TypeScript", "Tailwind", "PostgreSQL", "Prisma", "Neon", "Vercel"],
         repoUrl: LINKS.github,
+        // Produto no ar: o 2º clique no card abre o site em vez do perfil do GitHub
+        liveUrl: "https://tigest.vercel.app/",
         imageUrl: "/progress.jpg"
     },
     {

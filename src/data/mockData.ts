@@ -83,7 +83,7 @@ export const projectsData: Project[] = [
         // Novo projeto Tigest (fonte: resume-source/Habilidades-Tigest.md). Capa padrão até chegarem os prints
         id: "tigest",
         title: "Tigest",
-        description: "Sistema multiempresa de gestão e documentação para prestadores de serviços de TI: ordens de serviço, orçamentos, documentos técnicos com PDF e assinatura do cliente por link, patrimônio e locação, e diagnóstico automatizado de máquinas. Desde 09/2026.",
+        description: "Sistema multiempresa de gestão e documentação para prestadores de serviços de TI: ordens de serviço, orçamentos, documentos técnicos com PDF e assinatura do cliente por link, patrimônio e locação, e diagnóstico automatizado de máquinas. Desde 09/2026; já no ar e em uso.",
         summary: "",
         technologies: ["Next.js", "React", "TypeScript", "Tailwind", "PostgreSQL", "Prisma", "Neon", "Vercel"],
         repoUrl: LINKS.github,

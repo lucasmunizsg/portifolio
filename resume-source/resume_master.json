@@ -12,7 +12,7 @@
    "file": "Currículo-pt-Lucas Muniz.pdf",
    "title": "Desenvolvedor de Software Full Stack | Engenharia de IA e de Prompt",
    "loc": "Alagoas, Brasil",
-   "summary": "Desenvolvedor de Software full stack, criador de três produtos SaaS (Licits e Dimax, em pré-lançamento e já em uso real, e Tigest), com foco em engenharia de IA e engenharia de prompt: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals e controle de custo. Experiência em arquitetura de software (camadas, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python e serverless, PostgreSQL/Supabase e Firebase, com base em ciência de dados com Python.",
+   "summary": "Desenvolvedor de Software full stack, criador de três produtos SaaS (Licits e Dimax, em pré-lançamento e já em uso real, e Tigest, já no ar), com foco em engenharia de IA e engenharia de prompt: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals e controle de custo. Experiência em arquitetura de software (camadas, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python e serverless, PostgreSQL/Supabase e Firebase, com base em ciência de dados com Python.",
    "h": {
     "skills": "Habilidades",
     "exp": "Experiência",
@@ -223,7 +223,7 @@
     },
     {
      "name": "Tigest — Gestão e documentação para prestadores de serviços de TI",
-     "role": "Criador e desenvolvedor full stack",
+     "role": "Criador e desenvolvedor full stack · no ar, em uso",
      "dates": "09/2026 – Atual",
      "bullets": [
       "Sistema multiempresa (Next.js 15, React 19, TypeScript, PostgreSQL/Neon, Prisma) com clientes, máquinas, ordens de serviço, orçamentos, patrimônio e locação, e documentos técnicos (DFD, ETP, laudo) com impressão A4/PDF e assinatura do cliente por link.",
@@ -238,7 +238,7 @@
    "file": "Currículo-en-Lucas Muniz.pdf",
    "title": "Full-Stack Software Developer | AI & Prompt Engineering",
    "loc": "Alagoas, Brazil",
-   "summary": "Full-stack Software Developer who built three SaaS products (Licits and Dimax, pre-launch and already in real use, and Tigest), focused on AI engineering and prompt engineering: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals and cost control. Experience in software architecture (layered, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python and serverless, PostgreSQL/Supabase and Firebase, with a background in data science with Python.",
+   "summary": "Full-stack Software Developer who built three SaaS products (Licits and Dimax, pre-launch and already in real use, and Tigest, already live), focused on AI engineering and prompt engineering: LLMs (Claude, Gemini, Maritaca), tool calling, grounding, evals and cost control. Experience in software architecture (layered, multi-tenant, ADRs, Spec-Driven Development), React + TypeScript, FastAPI/Python and serverless, PostgreSQL/Supabase and Firebase, with a background in data science with Python.",
    "h": {
     "skills": "Skills",
     "exp": "Experience",
@@ -449,7 +449,7 @@
     },
     {
      "name": "Tigest — Management and documentation for IT service providers",
-     "role": "Creator & Full-Stack Developer",
+     "role": "Creator & Full-Stack Developer · live, in use",
      "dates": "09/2026 – Present",
      "bullets": [
       "Multi-tenant system (Next.js 15, React 19, TypeScript, PostgreSQL/Neon, Prisma) covering clients, machines, work orders, quotes, asset rental and technical documents (DFD, ETP, reports) with A4/PDF printing and client e-signature by link.",

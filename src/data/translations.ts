@@ -44,7 +44,7 @@ export const translations = {
       galleryPrev: "Tela anterior",
       galleryNext: "Próxima tela",
       galleryOpen: "Ver telas do projeto",
-      demoOpen: "Abrir demo interativa"
+      galleryLive: "Abrir o sistema"
     },
     experience: {
       subtitle: "Histórico",
@@ -152,7 +152,7 @@ export const translations = {
       galleryPrev: "Previous screen",
       galleryNext: "Next screen",
       galleryOpen: "View project screens",
-      demoOpen: "Open interactive demo"
+      galleryLive: "Open the live app"
     },
     experience: {
       subtitle: "History",

@@ -119,33 +119,27 @@ describe('ProjectsSection', () => {
         openSpy.mockRestore();
     });
 
-    it('opens the Tigest interactive demo and runs the CNPJ lookup', async () => {
-        // A demo simula o sistema com dados fictícios, sem abrir links externos
-        const openSpy = vi.spyOn(window, 'open').mockImplementation(() => null);
-        const withDemo: Project[] = [{
+    it('shows a link to the live app inside the gallery when liveUrl is set', () => {
+        // Tigest: galeria com telas reais e botão para abrir o sistema no ar
+        const project: Project[] = [{
             id: "5",
-            title: "Demo Teste",
-            description: "Projeto com demo",
+            title: "Sistema No Ar",
+            description: "Projeto com telas e link",
             technologies: ["Next.js"],
             repoUrl: "http://github.com/repo",
             liveUrl: "https://produto.exemplo/",
-            demo: "tigest"
+            gallery: [{ src: "/projects/teste/01.webp", caption: "Painel" }]
         }];
         render(
             <LanguageProvider>
-                <ProjectsSection projects={withDemo} />
+                <ProjectsSection projects={project} />
             </LanguageProvider>
         );
-        const card = screen.getAllByText('Demo Teste')[0].closest('.project-card') as HTMLElement;
+        const card = screen.getAllByText('Sistema No Ar')[0].closest('.project-card') as HTMLElement;
         fireEvent.click(card);
         fireEvent.click(card);
-        expect(openSpy).not.toHaveBeenCalled();
-        expect(screen.getByRole('dialog')).toBeInTheDocument();
-        fireEvent.click(screen.getByRole('button', { name: 'Buscar CNPJ' }));
-        expect(await screen.findByDisplayValue('Clínica Exemplo Ltda')).toBeInTheDocument();
-        fireEvent.keyDown(window, { key: 'Escape' });
-        expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
-        openSpy.mockRestore();
+        const link = screen.getByRole('link', { name: /Abrir o sistema/ });
+        expect(link).toHaveAttribute('href', 'https://produto.exemplo/');
     });
 
     it('renders project technologies', () => {

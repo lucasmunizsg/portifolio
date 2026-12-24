@@ -75,6 +75,14 @@ const ProjectGallery: React.FC<ProjectGalleryProps> = ({ project, onClose }) => 
                     </h3>
                 </div>
                 <div className="flex items-center gap-6">
+                    {/* Projetos no ar (ex: Tigest): a galeria mostra as telas e também leva ao sistema real */}
+                    {project.liveUrl && (
+                        <a href={project.liveUrl} target="_blank" rel="noopener noreferrer"
+                            className="hidden sm:inline-flex items-center gap-2 px-4 py-2 border border-white/15 hover:border-red-400 text-xs uppercase tracking-widest text-white transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-red-400">
+                            {t('projects.galleryLive') as string}
+                            <span className="material-symbols-outlined text-base">arrow_outward</span>
+                        </a>
+                    )}
                     <span className="font-label text-xs text-zinc-400 tracking-widest" aria-live="polite">
                         {index + 1} / {images.length}
                     </span>

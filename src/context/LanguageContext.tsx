@@ -1,15 +1,6 @@
-import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
+import React, { useState, useEffect, ReactNode } from 'react';
 import { translations } from '../data/translations';
-
-type Language = 'pt' | 'en';
-
-interface LanguageContextType {
-  language: Language;
-  setLanguage: (lang: Language) => void;
-  t: (key: string) => any;
-}
-
-const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
+import { LanguageContext, Language } from './useLanguage';
 
 export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
   const [language, setLanguage] = useState<Language>('pt');
@@ -26,18 +17,19 @@ export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }
     localStorage.setItem('language', lang);
   };
 
-  const t = (path: string) => {
-    const keys = path.split('.');
-    let result: any = translations[language];
-    
-    for (const key of keys) {
-      if (result && result[key]) {
-        result = result[key];
-      } else {
-        return path;
-      }
+  const t = <T,>(path: string): T => {
+    // Percorre as chaves como unknown (sem any), conferindo se ainda há um objeto a cada passo
+    let result: unknown = translations[language];
+
+    for (const key of path.split('.')) {
+      const next = typeof result === 'object' && result !== null
+        ? (result as Record<string, unknown>)[key]
+        : undefined;
+      // Chave inexistente: devolve o próprio caminho, para o erro aparecer na tela
+      if (!next) return path as T;
+      result = next;
     }
-    return result;
+    return result as T;
   };
 
   return (
@@ -45,12 +37,4 @@ export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }
       {children}
     </LanguageContext.Provider>
   );
-};
-
-export const useLanguage = () => {
-  const context = useContext(LanguageContext);
-  if (context === undefined) {
-    throw new Error('useLanguage must be used within a LanguageProvider');
-  }
-  return context;
 };

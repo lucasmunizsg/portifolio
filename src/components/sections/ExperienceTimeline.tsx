@@ -2,7 +2,7 @@ import React, { useState, useRef } from 'react';
 import { motion, useInView, Variants } from 'framer-motion';
 import { Experience } from '../../types';
 import BeamLine from '../BeamLine';
-import { useLanguage } from '../../context/LanguageContext';
+import { useLanguage } from '../../context/useLanguage';
 
 // Cor da seção "Jornada Profissional" atualizada de ciano para amarelo (255,255,0)
 const wordVariantsYellowSingleBlink: Variants = {

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { motion, Variants } from 'framer-motion';
 import { Project } from '../../types';
-import { useLanguage } from '../../context/LanguageContext';
+import { useLanguage } from '../../context/useLanguage';
 import ProjectGallery from './ProjectGallery';
 
 const wordVariantsRedSingleBlink: Variants = {

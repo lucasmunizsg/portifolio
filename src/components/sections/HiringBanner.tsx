@@ -1,5 +1,5 @@
 import React from 'react';
-import { useLanguage } from '../../context/LanguageContext';
+import { useLanguage } from '../../context/useLanguage';
 
 // Destaque visual de disponibilidade para contratação (CLT/PJ) e projetos freelance
 const HiringBanner: React.FC = () => {

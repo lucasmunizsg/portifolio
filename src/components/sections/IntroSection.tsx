@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence, Variants } from 'framer-motion';
 import { Profile, SocialLink, ResumeVersion } from '../../types';
-import { useLanguage } from '../../context/LanguageContext';
+import { useLanguage } from '../../context/useLanguage';
 
 // Efeito de acendimento (single blink) do título final "Faça Parte Dessa Jornada", em branco
 const wordVariantsWhiteSingleBlink: Variants = {

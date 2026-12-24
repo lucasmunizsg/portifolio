@@ -2,7 +2,7 @@ import React from 'react';
 import { motion, Variants } from 'framer-motion';
 import { Education } from '../../types';
 import EducationTimeline from './EducationTimeline';
-import { useLanguage } from '../../context/LanguageContext';
+import { useLanguage } from '../../context/useLanguage';
 
 // Cor da seção "Jornada Acadêmica" atualizada de esmeralda para verde (0,128,0)
 const wordVariantsGreenSingleBlink: Variants = {

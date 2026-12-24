@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion, Variants } from 'framer-motion';
-import { useLanguage } from '../../context/LanguageContext';
+import { useLanguage } from '../../context/useLanguage';
 
 // Lista das tecnologias efetivamente usadas para construir este portfólio,
 // com o slug correspondente no CDN da Simple Icons (https://simpleicons.org)

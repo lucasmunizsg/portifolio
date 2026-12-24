@@ -3,7 +3,6 @@ import { motion, Variants } from 'framer-motion';
 import { Project } from '../../types';
 import { useLanguage } from '../../context/LanguageContext';
 import ProjectGallery from './ProjectGallery';
-import TigestDemo from './TigestDemo';
 
 const wordVariantsRedSingleBlink: Variants = {
     hidden: { 
@@ -42,8 +41,6 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
     const [isPaused, setIsPaused] = useState(false);
     // Projeto cuja galeria de telas está aberta (null = fechada)
     const [galleryProject, setGalleryProject] = useState<Project | null>(null);
-    // Projeto cuja demo interativa está aberta (null = fechada)
-    const [demoProject, setDemoProject] = useState<Project | null>(null);
 
     const handleCardClick = (e: React.MouseEvent, project: Project) => {
         if (activeId !== project.id) {
@@ -51,9 +48,6 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
             e.stopPropagation();
             setActiveId(project.id);
             setIsPaused(true);
-        } else if (project.demo) {
-            // Demo interativa tem prioridade: o visitante usa o sistema simulado sem precisar de login
-            setDemoProject(project);
         } else if (project.gallery && project.gallery.length > 0) {
             // Projetos com prints (repositório privado) abrem a galeria em vez do GitHub, que daria 404
             setGalleryProject(project);
@@ -204,10 +198,10 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
                 }`}>
                     {/* Ícone de galeria nos projetos com prints; seta para os que abrem o repositório */}
                     <span
-                        className={`material-symbols-outlined text-xl transition-colors ${isActive ? 'text-red-400' : 'text-white'} ${project.demo || project.gallery?.length ? '-rotate-45' : ''}`}
-                        aria-label={project.demo ? (t('projects.demoOpen') as string) : project.gallery?.length ? (t('projects.galleryOpen') as string) : undefined}
+                        className={`material-symbols-outlined text-xl transition-colors ${isActive ? 'text-red-400' : 'text-white'} ${project.gallery?.length ? '-rotate-45' : ''}`}
+                        aria-label={project.gallery?.length ? (t('projects.galleryOpen') as string) : undefined}
                     >
-                        {project.demo ? 'play_circle' : project.gallery?.length ? 'photo_library' : 'arrow_outward'}
+                        {project.gallery?.length ? 'photo_library' : 'arrow_outward'}
                     </span>
                 </div>
             </div>
@@ -276,11 +270,6 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
             {/* Galeria em tela cheia (renderizada via portal no body) */}
             {galleryProject && (
                 <ProjectGallery project={galleryProject} onClose={() => setGalleryProject(null)} />
-            )}
-
-            {/* Demo interativa (renderizada via portal no body) */}
-            {demoProject?.demo === 'tigest' && (
-                <TigestDemo liveUrl={demoProject.liveUrl} onClose={() => setDemoProject(null)} />
             )}
         </section>
     );

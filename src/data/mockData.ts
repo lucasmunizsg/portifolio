@@ -87,11 +87,22 @@ export const projectsData: Project[] = [
         summary: "",
         technologies: ["Next.js", "React", "TypeScript", "Tailwind", "PostgreSQL", "Prisma", "Neon", "Vercel"],
         repoUrl: LINKS.github,
-        // Produto no ar: o 2º clique no card abre o site em vez do perfil do GitHub
+        // Produto no ar: o botão "Abrir o sistema" da galeria leva ao site
         liveUrl: "https://tigest.vercel.app/",
-        // 2º clique abre a demo interativa (TigestDemo); o link do sistema fica dentro dela
-        demo: "tigest",
-        imageUrl: "/projects/tigest/capa.jpg"
+        imageUrl: "/projects/tigest/capa.jpg",
+        // Telas reais do sistema (dados de teste; CNPJ, endereço, telefones e chave PIX borrados)
+        gallery: [
+            { src: "/projects/tigest/01-painel.webp", caption: "Painel geral com métricas e fluxo de ordens" },
+            { src: "/projects/tigest/02-clientes.jpg", caption: "Clientes com histórico de atendimentos" },
+            { src: "/projects/tigest/03-patrimonio.webp", caption: "Patrimônio e situação das máquinas" },
+            { src: "/projects/tigest/04-ordens-de-servico.webp", caption: "Ordens de serviço e fluxo documental" },
+            { src: "/projects/tigest/05-os-detalhe.webp", caption: "Detalhe da OS com documentos vinculados" },
+            { src: "/projects/tigest/06-os-documento.webp", caption: "Documento da OS pronto para A4/PDF" },
+            { src: "/projects/tigest/07-orcamentos.webp", caption: "Propostas e orçamentos" },
+            { src: "/projects/tigest/08-orcamento-detalhe.webp", caption: "Orçamento com conversão em OS" },
+            { src: "/projects/tigest/09-orcamento-documento.webp", caption: "Documento do orçamento com itens e total" },
+            { src: "/projects/tigest/10-laudos.webp", caption: "Laudos técnicos e coletor de diagnóstico" }
+        ]
     },
     {
         id: "4",

@@ -86,11 +86,22 @@ export const projectsDataEn: Project[] = [
         summary: "",
         technologies: ["Next.js", "React", "TypeScript", "Tailwind", "PostgreSQL", "Prisma", "Neon", "Vercel"],
         repoUrl: LINKS.github,
-        // Produto no ar: o 2º clique no card abre o site em vez do perfil do GitHub
+        // Produto no ar: o botão "Abrir o sistema" da galeria leva ao site
         liveUrl: "https://tigest.vercel.app/",
-        // 2º clique abre a demo interativa (TigestDemo); o link do sistema fica dentro dela
-        demo: "tigest",
-        imageUrl: "/projects/tigest/capa.jpg"
+        imageUrl: "/projects/tigest/capa.jpg",
+        // Telas reais do sistema (dados de teste; CNPJ, endereço, telefones e chave PIX borrados)
+        gallery: [
+            { src: "/projects/tigest/01-painel.webp", caption: "Dashboard with metrics and work-order flow" },
+            { src: "/projects/tigest/02-clientes.jpg", caption: "Clients with service history" },
+            { src: "/projects/tigest/03-patrimonio.webp", caption: "Assets and machine status" },
+            { src: "/projects/tigest/04-ordens-de-servico.webp", caption: "Work orders and document flow" },
+            { src: "/projects/tigest/05-os-detalhe.webp", caption: "Work order details with linked documents" },
+            { src: "/projects/tigest/06-os-documento.webp", caption: "Work order document ready for A4/PDF" },
+            { src: "/projects/tigest/07-orcamentos.webp", caption: "Proposals and quotes" },
+            { src: "/projects/tigest/08-orcamento-detalhe.webp", caption: "Quote with conversion to work order" },
+            { src: "/projects/tigest/09-orcamento-documento.webp", caption: "Quote document with items and total" },
+            { src: "/projects/tigest/10-laudos.webp", caption: "Technical reports and diagnostics collector" }
+        ]
     },
     {
         id: "4",

@@ -12,7 +12,7 @@ import HiringBanner from './components/sections/HiringBanner';
 import WelcomeGate from './components/WelcomeGate';
 
 import { useEffect } from 'react';
-import { useLanguage } from './context/LanguageContext';
+import { useLanguage } from './context/useLanguage';
 
 function App() {
     const { language, t } = useLanguage();

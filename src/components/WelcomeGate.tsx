@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion, Variants, AnimatePresence } from 'framer-motion';
-import { useLanguage } from '../context/LanguageContext';
+import { useLanguage } from '../context/useLanguage';
 
 const wordVariants: Variants = {
     hidden: { 
@@ -48,8 +48,9 @@ const WelcomeGate: React.FC = () => {
         setLanguage(language === 'pt' ? 'en' : 'pt');
     };
 
-    const welcomeLine1 = t('welcome.line1');
-    const welcomeLine2 = t('welcome.line2');
+    // Listas de palavras: informa o tipo, senão o padrão (texto) seria assumido
+    const welcomeLine1 = t<string[]>('welcome.line1');
+    const welcomeLine2 = t<string[]>('welcome.line2');
 
     return (
         <section

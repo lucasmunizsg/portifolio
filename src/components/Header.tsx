@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useLanguage } from '../context/LanguageContext';
+import { useLanguage } from '../context/useLanguage';
 
 const logoLetters = [
     { char: "J", roll: ["J", "M", "R", "Y", "J"] },

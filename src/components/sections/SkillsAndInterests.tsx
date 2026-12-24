@@ -87,12 +87,13 @@ const SkillsAndInterests: React.FC<SkillsAndInterestsProps> = ({ skills }) => {
         [skills]
     );
 
+    // Categorias comparadas direto: o tipo Skill já inclui todas (o cast 'as any' era desnecessário)
     // Seção "Habilidades" unifica as categorias Linguagem e Interesse,
     // já que a seção agora se resume a apenas Habilidades e Estudo
     const habilidades = useMemo(() =>
         sortedSkills.filter(s =>
-            (s.category as any) === 'Linguagem' || (s.category as any) === 'Language' ||
-            (s.category as any) === 'Interesse' || (s.category as any) === 'Interest'
+            s.category === 'Linguagem' || s.category === 'Language' ||
+            s.category === 'Interesse' || s.category === 'Interest'
         ),
         [sortedSkills]
     );
@@ -100,15 +101,15 @@ const SkillsAndInterests: React.FC<SkillsAndInterestsProps> = ({ skills }) => {
     // Categoria "Estudo" (antigo "Progresso"): temas e tecnologias em estudo contínuo
     const estudo = useMemo(() =>
         sortedSkills.filter(s =>
-            (s.category as any) === 'Estudo' || (s.category as any) === 'Study' ||
-            (s.category as any) === 'Progresso' || (s.category as any) === 'Progress'
+            s.category === 'Estudo' || s.category === 'Study' ||
+            s.category === 'Progresso' || s.category === 'Progress'
         ),
         [sortedSkills]
     );
 
     // Tema de cor por seção: Habilidades em azul (0,0,255), Estudo em laranja (255,165,0)
     const SkillCard = ({ skill, theme }: { skill: Skill; theme: 'habilidades' | 'estudo' }) => {
-        const isLanguage = (skill.category as any) === 'Linguagem' || (skill.category as any) === 'Language';
+        const isLanguage = skill.category === 'Linguagem' || skill.category === 'Language';
         const isHabilidades = theme === 'habilidades';
 
         return (

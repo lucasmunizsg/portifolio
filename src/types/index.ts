@@ -20,6 +20,8 @@ export interface Project {
     imageUrl?: string;
     // Prints do projeto exibidos na galeria em tela cheia (substitui o link do repositório quando ele é privado)
     gallery?: { src: string; caption: string }[];
+    // Demo interativa embutida no portfólio (por enquanto só o Tigest); tem prioridade sobre galeria e links
+    demo?: 'tigest';
 }
 
 export interface Experience {

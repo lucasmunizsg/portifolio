@@ -80,6 +80,20 @@ export const projectsData: Project[] = [
         ],
     },
     {
+        // Novo projeto Tigest (fonte: resume-source/Habilidades-Tigest.md). Capa padrão até chegarem os prints
+        id: "tigest",
+        title: "Tigest",
+        description: "Sistema multiempresa de gestão e documentação para prestadores de serviços de TI: ordens de serviço, orçamentos, documentos técnicos com PDF e assinatura do cliente por link, patrimônio e locação, e diagnóstico automatizado de máquinas. Desde 09/2026; já no ar e em uso.",
+        summary: "",
+        technologies: ["Next.js", "React", "TypeScript", "Tailwind", "PostgreSQL", "Prisma", "Neon", "Vercel"],
+        repoUrl: LINKS.github,
+        // Produto no ar: o 2º clique no card abre o site em vez do perfil do GitHub
+        liveUrl: "https://tigest.vercel.app/",
+        // 2º clique abre a demo interativa (TigestDemo); o link do sistema fica dentro dela
+        demo: "tigest",
+        imageUrl: "/progress.jpg"
+    },
+    {
         id: "4",
         // Renomeado de "Assistente Agropecuário" para "Agrogest"
         title: "Agrogest",
@@ -282,8 +296,11 @@ export const skillsData: Skill[] = [
     { id: "24", name: "PostgreSQL & Supabase", category: "Linguagem", yearLearned: 2025, usageTime: "Usado no Licits" },
     { id: "25", name: "Firebase", category: "Linguagem", yearLearned: 2025, usageTime: "Usado no Dimax" },
     { id: "26", name: "Docker & GitHub Actions", category: "Linguagem", yearLearned: 2025, usageTime: "Deploy e CI do Licits e Dimax" },
-    { id: "27", name: "Testes (Pytest, Vitest, Playwright)", category: "Linguagem", yearLearned: 2025, usageTime: "Cerca de 4.000 testes no Licits e Dimax" },
-    { id: "28", name: "Ciência de Dados com Python", category: "Estudo", yearLearned: 2023, usageTime: "Bootcamp DIO e prêmio Santander" }
+    { id: "27", name: "Testes (Pytest, Vitest, Playwright)", category: "Linguagem", yearLearned: 2025, usageTime: "Cerca de 4.700 testes no Licits, Dimax e Tigest" },
+    { id: "28", name: "Ciência de Dados com Python", category: "Estudo", yearLearned: 2023, usageTime: "Bootcamp DIO e prêmio Santander" },
+    // Cards vindos do Tigest
+    { id: "29", name: "Next.js & Prisma", category: "Linguagem", yearLearned: 2026, usageTime: "Usado no Tigest" },
+    { id: "30", name: "Segurança de Aplicações (OWASP)", category: "Linguagem", yearLearned: 2026, usageTime: "Tigest, Licits e Dimax" }
 ];
 
 

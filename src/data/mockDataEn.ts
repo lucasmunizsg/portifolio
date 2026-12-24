@@ -79,6 +79,20 @@ export const projectsDataEn: Project[] = [
         ],
     },
     {
+        // Novo projeto Tigest (fonte: resume-source/Habilidades-Tigest.md). Capa padrão até chegarem os prints
+        id: "tigest",
+        title: "Tigest",
+        description: "Multi-tenant management and documentation system for IT service providers: work orders, quotes, technical documents with PDF and client e-signature by link, asset rental and automated machine diagnostics. Since 09/2026; already live and in use.",
+        summary: "",
+        technologies: ["Next.js", "React", "TypeScript", "Tailwind", "PostgreSQL", "Prisma", "Neon", "Vercel"],
+        repoUrl: LINKS.github,
+        // Produto no ar: o 2º clique no card abre o site em vez do perfil do GitHub
+        liveUrl: "https://tigest.vercel.app/",
+        // 2º clique abre a demo interativa (TigestDemo); o link do sistema fica dentro dela
+        demo: "tigest",
+        imageUrl: "/progress.jpg"
+    },
+    {
         id: "4",
         // Renamed from "Agricultural Assistant" to "Agrogest"
         title: "Agrogest",
@@ -280,8 +294,11 @@ export const skillsDataEn: Skill[] = [
     { id: "24", name: "PostgreSQL & Supabase", category: "Language", yearLearned: 2025, usageTime: "Used in Licits" },
     { id: "25", name: "Firebase", category: "Language", yearLearned: 2025, usageTime: "Used in Dimax" },
     { id: "26", name: "Docker & GitHub Actions", category: "Language", yearLearned: 2025, usageTime: "Deploy & CI for Licits and Dimax" },
-    { id: "27", name: "Testing (Pytest, Vitest, Playwright)", category: "Language", yearLearned: 2025, usageTime: "About 4,000 tests across Licits and Dimax" },
-    { id: "28", name: "Data Science with Python", category: "Study", yearLearned: 2023, usageTime: "DIO bootcamp & Santander award" }
+    { id: "27", name: "Testing (Pytest, Vitest, Playwright)", category: "Language", yearLearned: 2025, usageTime: "About 4,700 tests across Licits, Dimax and Tigest" },
+    { id: "28", name: "Data Science with Python", category: "Study", yearLearned: 2023, usageTime: "DIO bootcamp & Santander award" },
+    // Cards vindos do Tigest
+    { id: "29", name: "Next.js & Prisma", category: "Language", yearLearned: 2026, usageTime: "Used in Tigest" },
+    { id: "30", name: "Application Security (OWASP)", category: "Language", yearLearned: 2026, usageTime: "Tigest, Licits & Dimax" }
 ];
 
 export const resumeDataEn: ResumeVersion[] = [

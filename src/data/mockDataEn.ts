@@ -79,7 +79,7 @@ export const projectsDataEn: Project[] = [
         ],
     },
     {
-        // Novo projeto Tigest (fonte: resume-source/Habilidades-Tigest.md). Capa padrão até chegarem os prints
+        // Novo projeto Tigest (fonte: resume-source/Habilidades-Tigest.md). Capa: print do painel simulado na apresentação do Tigest (dados fictícios)
         id: "tigest",
         title: "Tigest",
         description: "Multi-tenant management and documentation system for IT service providers: work orders, quotes, technical documents with PDF and client e-signature by link, asset rental and automated machine diagnostics. Since 09/2026; already live and in use.",
@@ -90,7 +90,7 @@ export const projectsDataEn: Project[] = [
         liveUrl: "https://tigest.vercel.app/",
         // 2º clique abre a demo interativa (TigestDemo); o link do sistema fica dentro dela
         demo: "tigest",
-        imageUrl: "/progress.jpg"
+        imageUrl: "/projects/tigest/capa.jpg"
     },
     {
         id: "4",
